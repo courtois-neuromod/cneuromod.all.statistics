@@ -6,7 +6,7 @@ ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-01	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	bold	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -15,7 +15,7 @@ ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-002	sub-06_ses-002_task-gamepad_run-02	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	bold	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -24,7 +24,7 @@ ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-01	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	bold	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -33,7 +33,7 @@ ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-003	sub-06_ses-003_task-gamepad_run-02	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	bold	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -42,7 +42,7 @@ ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-01	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	bold	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -51,7 +51,7 @@ ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-006	sub-06_ses-006_task-gamepad_run-02	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	bold	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -60,7 +60,7 @@ ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-01	gamepad	0.08568	ts_voxel_native	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	bold	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	physio	NA		NA	NA	NA	NA
@@ -69,5 +69,5 @@ ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	tsnr	True	MNI152NLin2
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	physprep	NA		NA	NA	NA	NA
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	ts_voxel_mni	True		True	True	False	False
 ses-007	sub-06_ses-007_task-gamepad_run-02	gamepad	0.08568	ts_voxel_native	True		True	True	False	False

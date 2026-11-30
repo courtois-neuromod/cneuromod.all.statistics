@@ -2,11 +2,11 @@
   "command": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics/.venv/bin/invoke refresh --source /home/runner/work/cneuromod.all/cneuromod.all --allow-drop",
   "environment": {
     "lockfiles": {
-      "requirements.txt": "803fc2212872c07da30b749ac8629754b393d2d8a2334419e712b5a3f384c360",
-      "uv.lock": "dbb32afa9ad01f2289f4eefd7ce71b70b3d1cb2f11e333d92dd7bf7f30937931"
+      "requirements.txt": "b93eb0e7a1ba4587440cf1286a5b1869ebfc65058e353cd63fc09e848244cdaa",
+      "uv.lock": "764685af86591b971f3f51332ae8e255248560107fd0704d849f8808de7dbcb4"
     },
     "packages": {
-      "airoh": "0.5.0",
+      "airoh": "0.6.0",
       "h5py": "3.16.0",
       "invoke": "3.0.3",
       "jsonschema": "4.26.0",
@@ -18,23 +18,23 @@
       "requests": "2.33.1",
       "s3fs": "2026.9.0"
     },
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
     "python": "3.12.16"
   },
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "825cd3fe8e56cf675c3d17832f6efc86c7ee7688",
+        "commit": "77f897654011f281105044e5e4e81ad8997363f2",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "c506788fbc016ad6f6391f0871c27767d4020cc5ce8ca65fc68500e6f5b76f16"
+    "manifest_sha256": "1e7a295e87b2409644afa4fd7731e5c7b51f858f3cac8aa93a720f53339279d6"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "abc931b85c351faf647905813762cd512f5ffeb5782a500d34fe678b07c07618",
+      "sha256": "c5d82b630290ac960ac56700c022ffffa08cd7aceb9ae266538f25eca33d98ad",
       "size_bytes": 13834
     },
     "cneuromod_maturity.csv": {
@@ -58,8 +58,8 @@
       "size_bytes": 34588
     },
     "completeness_summary.tsv": {
-      "sha256": "83b1844d5052e347304619f77bb526c02cebbb1274784be7a36ccaa2e3767362",
-      "size_bytes": 69077
+      "sha256": "73b121497f7ae25fc4a3eaca6cf7d5492e5e627de6a759ddf924cdefc1e4993a",
+      "size_bytes": 74570
     },
     "figure_cneuromod_comparison_per_subject.png": {
       "sha256": "026fb2467ac0add9e837e95cb1d20a21e963fee5798b6fd2a4a2d7dc7b87bdc2",
@@ -142,88 +142,88 @@
       "size_bytes": 3366
     },
     "release_dashboard.html": {
-      "sha256": "3cceb1e6a2af432c556b6b6f7411298b0bb8b9991d719e1e75f14395a594e32e",
-      "size_bytes": 301290
+      "sha256": "fed5205fe4146bd8286c0d804eb96665b274173c64b29fb9c562265247b9120b",
+      "size_bytes": 302103
     },
     "release_dashboard_data/emotion-videos.json": {
       "sha256": "48f17608b9813cfc49bb497e36aa55c8ceb13d89b5473d37475fd6a15e651e9e",
       "size_bytes": 62639
     },
     "release_dashboard_data/floc.json": {
-      "sha256": "d2b70f1c20623e9a376ff4bb62220b65fdfd69d23cfb0e5bd108f9414e26e524",
-      "size_bytes": 24413
+      "sha256": "fc6dfbfa0e2959a3d61b03266a9291063c39e9da3949cbdfb57100f9382f855b",
+      "size_bytes": 28209
     },
     "release_dashboard_data/friends.json": {
-      "sha256": "4ff1a6069f7f5a169b1504f16f93875ded7638c2ce428c627a05fe7b88dd2c6e",
-      "size_bytes": 1539178
+      "sha256": "6654486463b7ecb6ad22e076ec0648dd5664f2d7adf6409009301ebb4f2b68ce",
+      "size_bytes": 1937274
     },
     "release_dashboard_data/gamepad.json": {
-      "sha256": "b2cb02493b486786a32fd926469632171a81aa543ad852edfacfd4041e6cde74",
-      "size_bytes": 24705
+      "sha256": "38eb25ade696444b28d6fcc62a27239b8ba6c02eaf94662079c9954c0c8cea23",
+      "size_bytes": 28547
     },
     "release_dashboard_data/harrypotter.json": {
-      "sha256": "e09aec9ad4be86077c6580a0955de4524d7910689440283d6142081bf124a5a3",
-      "size_bytes": 24469
+      "sha256": "46bb82cffd56ea8087e1789177b45c8ef82c54be6c378b7a0fa4a2f7304518e2",
+      "size_bytes": 31994
     },
     "release_dashboard_data/hcptrt.json": {
-      "sha256": "0548eed399bb8a8938bdc23e79282eda9d25d328ea761dd23ef4da0d4359deec",
-      "size_bytes": 401428
+      "sha256": "10780961f37392c15d378c369184b535d48e8cc2338e3b364d90128aee6d095b",
+      "size_bytes": 549980
     },
     "release_dashboard_data/langlocalizer.json": {
-      "sha256": "1c21fe80908ce315c7a2d545f96fb55ab11c8d857645e65d74771f3d3b8ddbae",
-      "size_bytes": 33613
+      "sha256": "2df338f8db5a70a3ca1fb76627a6dcf27bc0d5990659a77efe09c2eb548be314",
+      "size_bytes": 38749
     },
     "release_dashboard_data/mario.json": {
-      "sha256": "424f0c15b77f9a290314df6a0d2239937aef4dfeeefa5aefc83b51c6b37f439d",
-      "size_bytes": 412674
+      "sha256": "c6ba4be8a74d0daddc59afcbc123a51a5f7e1ed6d4ef9c3425ab9509233e7487",
+      "size_bytes": 519536
     },
     "release_dashboard_data/mario3.json": {
-      "sha256": "0f47998a63688a1780d7e885255cf7682d3ff756327571f33c386b73021fc20f",
-      "size_bytes": 117216
+      "sha256": "f4b92ca66fd7bc2e5bd8a89f9bceb1c3c222b71a87c98073a87a2b79c3517bf5",
+      "size_bytes": 261025
     },
     "release_dashboard_data/mariostars.json": {
-      "sha256": "43f6556385a2b48b5bd1a1ed560a3e463f469e441a09709c5bd1641907ffff1c",
-      "size_bytes": 69570
+      "sha256": "733ac77c427c70a95da9977ef1000c375437af4efebcbc29fc3e4e1728ad1053",
+      "size_bytes": 153082
     },
     "release_dashboard_data/movie10.json": {
-      "sha256": "fd754b77415d474b443bad6252f8056f397ae5ce62eaa9041bd3ec214a2dcde5",
-      "size_bytes": 314177
+      "sha256": "a7d856c298b82f8a193710696967297560c259b0384170faf05519e5dc79c4e5",
+      "size_bytes": 395607
     },
     "release_dashboard_data/multfs.json": {
-      "sha256": "fffe58a5ad4fd7092b28a812ff165b0cf4364a57ee86a776d1bd1abc7bbf7ee4",
-      "size_bytes": 180751
+      "sha256": "5eb3f730cf6f38fd444632615a6da2bcc9bb00e671f3d6ef21d1edca435f948c",
+      "size_bytes": 253201
     },
     "release_dashboard_data/mutemusic.json": {
-      "sha256": "dec32dad88fb1f92a39e646e393b592b9580875d58aca1da502e32980d03ea98",
-      "size_bytes": 57026
+      "sha256": "2030574e0a399fab21c5606483ebf20f0526368afc1240ea61f1bc44ad5331c5",
+      "size_bytes": 78369
     },
     "release_dashboard_data/narratives.json": {
-      "sha256": "442ee93107f32a614dcdb0aa475a2563da671d5c362ca43f57e74ea05355ef0e",
-      "size_bytes": 248189
+      "sha256": "a058072b35cf3fb5c98eadb3ea2b38b44c4706b383012e8e7438b9f0fd7fb4ac",
+      "size_bytes": 343142
     },
     "release_dashboard_data/ood.json": {
-      "sha256": "f0a0bda7d7e50d83acbb40f37dbea6a22a318f8cb8d112c11ebec17b3cce6f2d",
-      "size_bytes": 16436
+      "sha256": "373dcf51fd93b49a8a847f9da842fca85a6b594328f1f39e9a24cf2fd914e4e8",
+      "size_bytes": 36884
     },
     "release_dashboard_data/petit-prince.json": {
-      "sha256": "89ff76e4038281214694c1eb289a66b23af592b97f8ec769cd756304b25a51a0",
-      "size_bytes": 51803
+      "sha256": "94d92ba5a08d6ca02b61310d5419d81ee96b5cb22e3fad6d8d4504f5d7188d64",
+      "size_bytes": 71231
     },
     "release_dashboard_data/retinotopy.json": {
-      "sha256": "801cc42fbefabeae6f44a420ed8fa6609dcd29f0faea4aba062b0fde22e542f7",
-      "size_bytes": 37680
+      "sha256": "00ddcc8f8e7eabe7c7f988f4db4b7cb7fbe5cac84f59b209f2110b901b957d79",
+      "size_bytes": 51553
     },
     "release_dashboard_data/shinobi.json": {
-      "sha256": "642b956030a8b6b66354931902a1509a713e351cbc9d55ac9daa1ed7d20a89ed",
-      "size_bytes": 167096
+      "sha256": "7e8c0cdbf75dc2743d59c071604424196d2880f7d6d68be20e004779ad709f1b",
+      "size_bytes": 215313
     },
     "release_dashboard_data/things.json": {
-      "sha256": "2f5ef8593a3253138cc0500a2d2fefb83a97716e6b35ea58e5662ec95986097c",
-      "size_bytes": 495319
+      "sha256": "00bebb970d99bf1bbe53b146afafd8db3e3ca4f3c5c5a75a0354f9b2068df855",
+      "size_bytes": 679605
     },
     "release_dashboard_data/triplets.json": {
-      "sha256": "8261a73b566fca8bbd773ea601bce9262b8cd3079ee749dfc2aafd749880b98d",
-      "size_bytes": 213944
+      "sha256": "f971dd4ed0bd9ca55b03fbeeb94c21cb5f6c3812084b43aadc60d3b1a8562aec",
+      "size_bytes": 295028
     },
     "run_tables/emotion-videos/emotion-videos_sub-01_runs.tsv": {
       "sha256": "27ee958acb732adb564b90d86ea90c7affb7509bc19267b416eefbbff623892e",
@@ -246,364 +246,364 @@
       "size_bytes": 30067
     },
     "run_tables/floc/floc_sub-01_runs.tsv": {
-      "sha256": "5767fe89757d86babc1d29e5e45af81bb5e2f55f55a8ea7fb7213f3bd65760e0",
-      "size_bytes": 10267
+      "sha256": "9a9c9c2794b79e432ba51af95ea0237a89c057eb9ad651f0b97cdf6b87618354",
+      "size_bytes": 10243
     },
     "run_tables/floc/floc_sub-02_runs.tsv": {
-      "sha256": "eaa5c4f38f5ca6392c933b69403b3477f789d1f710f8dd411552cbe48b6ff1d6",
-      "size_bytes": 10205
+      "sha256": "10519dd37fc54984172596ab0a4e968d3a7881079ae4279066facbbb626c3fc7",
+      "size_bytes": 10187
     },
     "run_tables/floc/floc_sub-03_runs.tsv": {
-      "sha256": "caa4f113c8068e09b7dd1582b237209e756420e132bb2fa96ac796c9e3e86cc9",
-      "size_bytes": 10205
+      "sha256": "62f418c2cbf1c3c1a32c16576efd4323545776cde0048fedd748686d6eb3040e",
+      "size_bytes": 10187
     },
     "run_tables/friends/friends_sub-01_runs.tsv": {
-      "sha256": "8f17c34d78205c5fccabeda9b12cb2ccc15f4b5fd9d259f897286b4d99075aff",
-      "size_bytes": 307441
+      "sha256": "0271f345ad311fbcf42f9a83514cff8a11ea7951170668e22883b975299703f6",
+      "size_bytes": 306371
     },
     "run_tables/friends/friends_sub-02_runs.tsv": {
-      "sha256": "c364ec164881824305cbd1ca349b2aa26a3a1b9965dd22717c974ed3912460df",
-      "size_bytes": 307388
+      "sha256": "bd26ba95cdf1288427a597988ff67700362b8b215c8bc69b71d3d24b344d62ab",
+      "size_bytes": 306318
     },
     "run_tables/friends/friends_sub-03_runs.tsv": {
-      "sha256": "a3d510be51fd7070c899947bd87d001c8e8774f3b24473b0a5a808a970930a3c",
-      "size_bytes": 306622
+      "sha256": "19af174dcc1cf9718cd6a382de378ec1e178e2c8a8fc3dbeedc64d97faa3e871",
+      "size_bytes": 305556
     },
     "run_tables/friends/friends_sub-04_runs.tsv": {
-      "sha256": "4809577df08123406a63cc3ff94d188befe0fa748ff51381b85b8d7da3bea2a7",
-      "size_bytes": 181924
+      "sha256": "cb26f98dc51e8cae3ef543129bcf9d47770e0cd544444cc524c727b9cb9411fe",
+      "size_bytes": 181528
     },
     "run_tables/friends/friends_sub-05_runs.tsv": {
-      "sha256": "cb04e14ab8651690d47d0215e282335e21ed6738e563d6003aac14afa70971f1",
-      "size_bytes": 303094
+      "sha256": "1f84bcc67e78bf6ceb5f6865d57e3fde6d8dcf0470c67c8e91a42a090c68bb73",
+      "size_bytes": 302032
     },
     "run_tables/friends/friends_sub-06_runs.tsv": {
-      "sha256": "cc54dae9334fd6d35ed30eec9f2ffd6ba9a7f9863337de5f1e1c775421b4e946",
-      "size_bytes": 308378
+      "sha256": "ce2334a3b6d604745024adf1c50741f69404607a789c23c55224c8d9c98538db",
+      "size_bytes": 307310
     },
     "run_tables/gamepad/gamepad_sub-01_runs.tsv": {
-      "sha256": "b3f2867f2c7a9f20bd3b177903f6d5f0acd4c0ad9126620c7e88231e9f5542a9",
-      "size_bytes": 9111
+      "sha256": "61a5bfce93c244a99c6ddfa1e8be32c4b69446ef44a1ef2a858333b2577bcdcd",
+      "size_bytes": 9091
     },
     "run_tables/gamepad/gamepad_sub-02_runs.tsv": {
-      "sha256": "f9b1080ab40cba896fc17b6f84cf84830fdb39bec55a611d6d3075c52742d181",
-      "size_bytes": 7303
+      "sha256": "fa995cf8195bc177277907929318705db9f3214ac3d808604ca400bb988f8594",
+      "size_bytes": 7287
     },
     "run_tables/gamepad/gamepad_sub-03_runs.tsv": {
-      "sha256": "ba82d96306b6b0a1abb1df59dbee5d00385794b27ee7d0c5a7c557468e573a52",
-      "size_bytes": 7303
+      "sha256": "cd8f9821fe24e56234b5b6c836934e681ce61924a531dbb34ff800884e1bdcba",
+      "size_bytes": 7287
     },
     "run_tables/gamepad/gamepad_sub-06_runs.tsv": {
-      "sha256": "ccb557b6336ca7ef8cb0efe7c6620006ff44865363f2b780d3f4fec1ce1921af",
-      "size_bytes": 7303
+      "sha256": "a1ea36902bcaa86968fd8112cfddcc1bd5b8b0c432556da1ebc5bd1ee7e8c872",
+      "size_bytes": 7287
     },
     "run_tables/harrypotter/harrypotter_sub-01_runs.tsv": {
-      "sha256": "0b06c5d08c5626d86c78ba543c6b96b457f51fb92b1564d710251ed23388d6f6",
-      "size_bytes": 6484
+      "sha256": "f244b4a6ff98671e76b6ddcaf8bcaf605ef5a7b389982dfd6b822cb97eee024b",
+      "size_bytes": 6456
     },
     "run_tables/harrypotter/harrypotter_sub-02_runs.tsv": {
-      "sha256": "6927deed7015e0c1940bb8fd773850358cdf7a8d373c8ac8fa598f0496a50a00",
-      "size_bytes": 6484
+      "sha256": "735654aff7ac1f417a2ee7ef654d3937b18b70df98b7235eb4d78bb336badd05",
+      "size_bytes": 6456
     },
     "run_tables/harrypotter/harrypotter_sub-03_runs.tsv": {
-      "sha256": "2d7cfe72f58b6c04f7e6be17f1cfe20162febd0dc2d96b5a456091f53a569068",
-      "size_bytes": 6484
+      "sha256": "1d0501156ba94c32d926a5ecac2c9f87952876befb5b2ede8c0d565c7ce8ac43",
+      "size_bytes": 6456
     },
     "run_tables/harrypotter/harrypotter_sub-05_runs.tsv": {
-      "sha256": "62df768f53fa17d9010c02bee9d5692dec2a5b26719b8f9e74badf58ee99d8f7",
-      "size_bytes": 6484
+      "sha256": "0aff4e7b34e1be88e06f6c96051738093dc56592168de992f83b0b7af6f39ec7",
+      "size_bytes": 6456
     },
     "run_tables/harrypotter/harrypotter_sub-06_runs.tsv": {
-      "sha256": "9968a9148060bfb71d9f010130767674cfc3f66f0850118d6ef393d3d6442b4b",
-      "size_bytes": 6484
+      "sha256": "dd66a5d3d76b31c8864220138d206ebdfbbb35f7c4fa26081c75bdc338d1a840",
+      "size_bytes": 6456
     },
     "run_tables/hcptrt/hcptrt_sub-01_runs.tsv": {
-      "sha256": "3880cf8ae3e6bc3e9d63f4609e78a611454177a1d6b263d8f3b0df9f22ad80a8",
-      "size_bytes": 96249
+      "sha256": "3b2b828a052d89bf83d0180b10ae89c0157b68fa6784b9faa25d3afffb657063",
+      "size_bytes": 95821
     },
     "run_tables/hcptrt/hcptrt_sub-02_runs.tsv": {
-      "sha256": "25f523ea17538721c70704d955adf61f68bba3f1518381974089a90407200f11",
-      "size_bytes": 99024
+      "sha256": "7a7bed3e3b1e322a1fd076ae334c8aa6d6dfecf88a1644276fa5051a194cb2fd",
+      "size_bytes": 98584
     },
     "run_tables/hcptrt/hcptrt_sub-03_runs.tsv": {
-      "sha256": "700231b1cd51c6ceefead7c404b903cfb346cf9018630a6259577ce0883f4d21",
-      "size_bytes": 99024
+      "sha256": "66963532f1d9b869a7dc88caa69fc0d3d4be20705557e6ae070706d195239a3b",
+      "size_bytes": 98584
     },
     "run_tables/hcptrt/hcptrt_sub-04_runs.tsv": {
-      "sha256": "5a716d5b634238a65e1988bddb016b774234b706bef0892a748940286b21d4b0",
-      "size_bytes": 93274
+      "sha256": "e31d886f9f79e3f0cbb057c5889e2dfc3eb15f94567f7da6cf09c40aad58d0b0",
+      "size_bytes": 93068
     },
     "run_tables/hcptrt/hcptrt_sub-05_runs.tsv": {
-      "sha256": "8cd3e80dcdea1c7b9c376a91e359f8e35f421fc8dbc1afb3bd1f89e5674b6912",
-      "size_bytes": 91765
+      "sha256": "0aef8149ded088ba5dce3b989a51bac2ea897b867fc484187562d98192cf57c0",
+      "size_bytes": 91357
     },
     "run_tables/hcptrt/hcptrt_sub-06_runs.tsv": {
-      "sha256": "efb550766359c529ccdd3faab4eb85b5ff63588451bebaa8043fe1400c0ce4ab",
-      "size_bytes": 113389
+      "sha256": "90e96ac624f057cd01700c993d382d8bbc3d91e59eee6629e672df73b836744d",
+      "size_bytes": 112885
     },
     "run_tables/index.tsv": {
       "sha256": "3e97b89e65bd7ba90e784ca5f53a9a1c265f0f276f8065fc9dc5fbcae138fcc9",
       "size_bytes": 6174
     },
     "run_tables/langlocalizer/langlocalizer_sub-01_runs.tsv": {
-      "sha256": "06fd3cbd8f5982d730604297dfb3e5022e988bc459c9d0e423a1052724e7602e",
-      "size_bytes": 10255
+      "sha256": "5bc70d6811576127a74274d4f93def4f09da51ccfde36feccfb43f488254f2d0",
+      "size_bytes": 10231
     },
     "run_tables/langlocalizer/langlocalizer_sub-02_runs.tsv": {
-      "sha256": "df78d4256af19002832e15251d922d05eb2dfa1dce02ad50ced41f5bfa14bd28",
-      "size_bytes": 10255
+      "sha256": "3021fad8036e364631f20898827d0874d39bb32467c575260b07f9d49437b9fb",
+      "size_bytes": 10231
     },
     "run_tables/langlocalizer/langlocalizer_sub-03_runs.tsv": {
-      "sha256": "ac699eb5528473756b461f20ef383ddebc80b2f3d29707198283bf5ee75542e7",
-      "size_bytes": 10255
+      "sha256": "412d34f825495877124c7f07d928f4fbecda1cbfc3b46822c74429fcc51ca687",
+      "size_bytes": 10231
     },
     "run_tables/langlocalizer/langlocalizer_sub-05_runs.tsv": {
-      "sha256": "b83a083ff392014847a3a5476e2055417557a9ada9a4aaa10675b828007bce52",
-      "size_bytes": 10255
+      "sha256": "03220e4c853995cd92d2b41628b423b17494af45fedba9d7b80f823a4468747f",
+      "size_bytes": 10231
     },
     "run_tables/mario/mario_sub-01_runs.tsv": {
-      "sha256": "b98672b233bc5b136952da9b6efe4ead1baf53cadda7bd911a0cc4cf03e454fa",
-      "size_bytes": 79091
+      "sha256": "ea70bf7ce80dd70a91b1dd8bea29097f6136fe68e217759fd0f0a1edda0c20c4",
+      "size_bytes": 78755
     },
     "run_tables/mario/mario_sub-02_runs.tsv": {
-      "sha256": "131d93ec3648d4c0d679ae2d70a760b91e21936fa9fb791656e95a842f67c309",
-      "size_bytes": 96113
+      "sha256": "0c23160fa04ac7915c4e16e2371ad6d8f991cbf16b039f41d58c9ad0771abe83",
+      "size_bytes": 95711
     },
     "run_tables/mario/mario_sub-03_runs.tsv": {
-      "sha256": "9976422fd65162c05041fa44a3b86be275d0b3e213550aa5b76999022e5cca62",
-      "size_bytes": 90417
+      "sha256": "23121e63ff72b00e42b583c474d028a75dba419bca1a05900347f00a8180b572",
+      "size_bytes": 90033
     },
     "run_tables/mario/mario_sub-05_runs.tsv": {
-      "sha256": "61eaab5d73cd1ae12ffdf5868c8c20131eed82b8cd790ac209170fe8fa50089d",
-      "size_bytes": 93543
+      "sha256": "161d02bca8fa12e59142a71090d1073a1c488fba7fd8bbcb6882ce4815e38dde",
+      "size_bytes": 93143
     },
     "run_tables/mario/mario_sub-06_runs.tsv": {
-      "sha256": "d6c3bb2917d26c7724a8e29d5f2e940ee9cfb6715476cdc9f0600aa7e72ad8a2",
-      "size_bytes": 96064
+      "sha256": "116a26e0ec8100ed9d1d842c0c1495c62c480fe5cc5327ea30949a99045753b3",
+      "size_bytes": 95656
     },
     "run_tables/mario3/mario3_sub-01_runs.tsv": {
-      "sha256": "f547197dbc6473e65c7bff383b13e0ce96c2b1934fcf62c378a099801232f0ee",
-      "size_bytes": 61631
+      "sha256": "00a1c578a492d7e2bde81c06896f7e435cdc7f625ececa7ff65823b69a2e53da",
+      "size_bytes": 61371
     },
     "run_tables/mario3/mario3_sub-02_runs.tsv": {
-      "sha256": "e88382c3bdf7d9a2a04e305e0ccd9ab14ff5ba642ddf8b2e90688216049f9f03",
-      "size_bytes": 66178
+      "sha256": "2b29130386a92f9190cccee8e22e355657d40287a14f12cd2e5bb635f635dd64",
+      "size_bytes": 65890
     },
     "run_tables/mario3/mario3_sub-03_runs.tsv": {
-      "sha256": "9358cf73dde0390f237e96a338a5e1bbf2b8fd27bf33e931fa6544433d595630",
-      "size_bytes": 65296
+      "sha256": "ad0e9fd22fe3f98e823dd374b35d1d526720e43e3bd826b84d39a0293a5ed0b1",
+      "size_bytes": 65004
     },
     "run_tables/mario3/mario3_sub-05_runs.tsv": {
-      "sha256": "af3982f8ffb64bf80e40847b1c92d39a76604089f2784d564ad3103d91498bc3",
-      "size_bytes": 58153
+      "sha256": "0673f42154ad75841b3ba2ee172b9d07a8ad066c54aefed2053921ba1aa03028",
+      "size_bytes": 57828
     },
     "run_tables/mario3/mario3_sub-06_runs.tsv": {
-      "sha256": "797e28a84097b76cf56da17bc70b5d50126d21826a46ebe445fe207f73218cd3",
-      "size_bytes": 50071
+      "sha256": "6039fe4e5386efde1ea2ded6a0e9f75c7c37fdd20508316d8b42b051f7a8ad39",
+      "size_bytes": 49847
     },
     "run_tables/mariostars/mariostars_sub-01_runs.tsv": {
-      "sha256": "583de267036739a5a662a4a1b0bbcb7a5cbf4dcaa55f14eafcd12cc141aef126",
-      "size_bytes": 26116
+      "sha256": "88c1ce213e6f1feae78efbad1bea60d8f4332bd84498367ca11b382fdc4615c7",
+      "size_bytes": 26008
     },
     "run_tables/mariostars/mariostars_sub-02_runs.tsv": {
-      "sha256": "fe860aae7eece1ae70085c6e3ad1296adfad100e57641c554330518373680a63",
-      "size_bytes": 30950
+      "sha256": "e7cc90e8ef75f70526f74c327abb64f9fafacdaecfb2d4a3764d51ed44abd2f9",
+      "size_bytes": 30790
     },
     "run_tables/mariostars/mariostars_sub-03_runs.tsv": {
-      "sha256": "6489509ce6644eed015d401df5c275a2075bdd78f75fe3356f2a6f1568ee7d0c",
-      "size_bytes": 34810
+      "sha256": "036a88afd92c8ec6e50b2b0609dfed68da5a5010e453584a0398c6d0942aeb51",
+      "size_bytes": 34666
     },
     "run_tables/mariostars/mariostars_sub-05_runs.tsv": {
-      "sha256": "0b317976ac5fbe039e56fdffb096dbcb78f78914ac783b04e0ecf3a9c79ce9b4",
-      "size_bytes": 39605
+      "sha256": "1b20a60c1d9a8bebe8334cb718263fbb3399be333dc666b424f691dcdb0d8bba",
+      "size_bytes": 39449
     },
     "run_tables/mariostars/mariostars_sub-06_runs.tsv": {
-      "sha256": "d42dde1992f8fcd4ba3d3d495d30ba30846884d511f7c2c94fbf3245213d1862",
-      "size_bytes": 44433
+      "sha256": "243f3f9e95ef4bf5aabd218ccda2e965feae00a2c73dc5f00deb08ff5af1faeb",
+      "size_bytes": 44249
     },
     "run_tables/movie10/movie10_sub-01_runs.tsv": {
-      "sha256": "e737896285b2aa07f2ce490748f0cc165dcc48db812fd399dd51f316128136b1",
-      "size_bytes": 58446
+      "sha256": "4214ea66080e27a963979095a2ca75449cd555abcaa83fd22c66a1653a0f6f51",
+      "size_bytes": 58202
     },
     "run_tables/movie10/movie10_sub-02_runs.tsv": {
-      "sha256": "e221ecde51ac5843b72c2e21b4521fb9bcbeee7bf666efd5b5bf92e76558cd3a",
-      "size_bytes": 58562
+      "sha256": "7e12dd601fc6d8d7f0288052e52dadb8260295834cc382975fb3cf498c49f14f",
+      "size_bytes": 58318
     },
     "run_tables/movie10/movie10_sub-03_runs.tsv": {
-      "sha256": "4513a65936aa3a757bfd7471ee2ee89d896c34ef95a927b0519ce80cafc928ee",
-      "size_bytes": 58549
+      "sha256": "d7ad2407c1ab914899f1241b09edfac083f991b9b67c4bfa79750dda134bc46e",
+      "size_bytes": 58305
     },
     "run_tables/movie10/movie10_sub-04_runs.tsv": {
-      "sha256": "1b7aa9250d97e22d8a8a900b1c7c9e64f2704292f01bbf5eedca964a27588294",
-      "size_bytes": 58985
+      "sha256": "f879b1d4ba4b213119e4401b1981f07eeeb0bf38c44164c8ecafa51fbf4704dd",
+      "size_bytes": 58863
     },
     "run_tables/movie10/movie10_sub-05_runs.tsv": {
-      "sha256": "b1321b1ee74154f5a916ab0d20e58506626c6913aaeb70a6310f041bd57d950e",
-      "size_bytes": 58244
+      "sha256": "3b7c59927f6c0fff7ae50eaed13319d36bd2317497f8fe41e265d15c7f47e9c9",
+      "size_bytes": 58000
     },
     "run_tables/movie10/movie10_sub-06_runs.tsv": {
-      "sha256": "af9c5d3b678a2234b3dac7d1d825cf1860d9ca1b135a375d80e4ff4e25c65d81",
-      "size_bytes": 58575
+      "sha256": "e2ea26404422f335ae38a3dfdbc7b8321dc337653313368e27fb120b46e37961",
+      "size_bytes": 58331
     },
     "run_tables/multfs/multfs_sub-01_runs.tsv": {
-      "sha256": "6ce768e061e6677341e105ebda392943ece20ef1aad2f06c8069fb5e419b5a24",
-      "size_bytes": 24355
+      "sha256": "6e7ba9b866a4b572111db987725d810e39a2976ce237fb014c844aa01a4141f0",
+      "size_bytes": 24243
     },
     "run_tables/multfs/multfs_sub-02_runs.tsv": {
-      "sha256": "0c43e8206c5dea2401af988260c0a5a8e462f6cee90a060620116fce31d1016a",
-      "size_bytes": 54700
+      "sha256": "9335e258cc851c75c7944278dd5249027931aca8ff51e3d15d310a17dc8def23",
+      "size_bytes": 54448
     },
     "run_tables/multfs/multfs_sub-03_runs.tsv": {
-      "sha256": "4b12ed5bfaba940b5be56965701aa7e0ea3be06b2acdd22aef554582ccf1ca71",
-      "size_bytes": 97183
+      "sha256": "65360cea5c535219dcc51e03cfd90a1533745ab6548ccae9b51e4bea2c4e6de9",
+      "size_bytes": 96735
     },
     "run_tables/multfs/multfs_sub-05_runs.tsv": {
-      "sha256": "db2faac34dd83a238001c35aa55b1ef673bc5ecf6471cb0c67e9c48a9394a55e",
-      "size_bytes": 12217
+      "sha256": "f0c01b9ee6b296b5f6ef41804f9623cd3487eb774374157db411be955b3c02e3",
+      "size_bytes": 12161
     },
     "run_tables/multfs/multfs_sub-06_runs.tsv": {
-      "sha256": "7f17615b5e1f72952fa43b71b7bd36d57ea0dd99129573a62d0d183ec3c3fd55",
-      "size_bytes": 91114
+      "sha256": "a55f9ade0d969005994c6fd1446511c227ce8e82137bd84020acddfb124c3988",
+      "size_bytes": 90694
     },
     "run_tables/mutemusic/mutemusic_sub-01_runs.tsv": {
-      "sha256": "7f1e71a2c8784d2683446bc11c906e9a71fde0789665bf9a91008f9eaaf35e1e",
-      "size_bytes": 16996
+      "sha256": "73aa11532d91ac0b5e68f17406c4909074ba294ec1f148a510df9931e3a70ff7",
+      "size_bytes": 16939
     },
     "run_tables/mutemusic/mutemusic_sub-02_runs.tsv": {
-      "sha256": "e0edb93b968f386e69789bc6434b4b7aa7711350848a73ba109ca83f916229de",
-      "size_bytes": 17017
+      "sha256": "3360e1fada8cb412da937c21678dc3f767cd33e39314305d03243056e17ca66b",
+      "size_bytes": 16945
     },
     "run_tables/mutemusic/mutemusic_sub-03_runs.tsv": {
-      "sha256": "7385f1666bdf9f6b02693e5ec5f705791e799e49a3431e0f479f7541f45b4d52",
-      "size_bytes": 17005
+      "sha256": "2a4c6c20ff1d506ff6cf7ad0a31e5d1fa51538ef6bef8195c535b454898b8780",
+      "size_bytes": 16936
     },
     "run_tables/mutemusic/mutemusic_sub-05_runs.tsv": {
-      "sha256": "78dec2e42ae00effa73f9f72be9cafd62894f6332b818717f73bdea283f1d60e",
-      "size_bytes": 17967
+      "sha256": "1ebe5ca2bf68ebcfea40f2c6c53db76fba444dfec41e4c35b4f594e5f46a7296",
+      "size_bytes": 17912
     },
     "run_tables/mutemusic/mutemusic_sub-06_runs.tsv": {
-      "sha256": "9aba1397b02781133375e251e1b15542f6a0f13903e26004b602b836ccfb54a9",
-      "size_bytes": 17020
+      "sha256": "506eacefa391521985abd6e31b71d658845971790325a7e7cd809302ce6727ba",
+      "size_bytes": 16954
     },
     "run_tables/narratives/narratives_sub-01_runs.tsv": {
-      "sha256": "b3532621e1a1dc42b71643f60ab840ee688904ec456b127454b9fd42d6bbc451",
-      "size_bytes": 76075
+      "sha256": "8a7df33edae0348fd8cb2ed38f99508a33a04a6e58b75b78a90c5d90a2bc78a5",
+      "size_bytes": 75763
     },
     "run_tables/narratives/narratives_sub-02_runs.tsv": {
-      "sha256": "3a35dd7425f0dac907e9aaba699a48562c1607f3242e31b08ffd659a477f2d91",
-      "size_bytes": 76075
+      "sha256": "9cf18d9d21081a28f9693b6139e9b052b00c906c56c80cd072df01f4776a9a6d",
+      "size_bytes": 75763
     },
     "run_tables/narratives/narratives_sub-03_runs.tsv": {
-      "sha256": "49770ac2165d3b4acbb52ff9391c905216d5fb3d0bf8c30a70c8cdcb333120b6",
-      "size_bytes": 75922
+      "sha256": "47d189e9c01046dbf9e01571c3d95efb2dc3cdce74595ac2e6d8ca811f998f93",
+      "size_bytes": 75610
     },
     "run_tables/narratives/narratives_sub-05_runs.tsv": {
-      "sha256": "70140cdb15e017de753c42e37e27512748bc94b9eadd60533ea83ac9c1ba6b4a",
-      "size_bytes": 75133
+      "sha256": "5d50b0942bac95e687c143fa17d0debc2bfe55fb463356bca66267c742837f82",
+      "size_bytes": 74825
     },
     "run_tables/narratives/narratives_sub-06_runs.tsv": {
-      "sha256": "8e6f75e56bc0fc81d8f348b9dac171fff465017a0bfa7d926513e111a3c74353",
-      "size_bytes": 76048
+      "sha256": "7fc345c51ec91c3fed8063078262b674287db6fa9a654445cd807b0ce4640fc4",
+      "size_bytes": 75736
     },
     "run_tables/ood/ood_sub-01_runs.tsv": {
-      "sha256": "b3b43c7ce105a1065008924ac75c4c1644cca0c0cb45253e0f11daf79a60e22e",
-      "size_bytes": 10818
+      "sha256": "4a92e860e8d83a749028e7eb1410aea3af16663c796c66b28537d05f855ea2ff",
+      "size_bytes": 10770
     },
     "run_tables/ood/ood_sub-02_runs.tsv": {
-      "sha256": "e06ed218dbbc1aed9b0d086e82a0abf77dcd68c8ed552816fe788825a4829ef0",
-      "size_bytes": 10819
+      "sha256": "31e6bd98d38c28ba5ac5e210c8ba247d4d20bb00c2ed740a2374b16befe38aa0",
+      "size_bytes": 10771
     },
     "run_tables/ood/ood_sub-03_runs.tsv": {
-      "sha256": "d14ffc211389da737a5d672bf6e1e544c902ad3c944c70bc311c67c37724618a",
-      "size_bytes": 10819
+      "sha256": "32051e3ab5900072ebae2149534db4e56b29fbee63bcf2bce89dfe62177acbe0",
+      "size_bytes": 10771
     },
     "run_tables/ood/ood_sub-05_runs.tsv": {
-      "sha256": "c0113224e3f841837b906a0521e66e1a0db8f263726ff6ec21d75f2369d515b0",
-      "size_bytes": 10819
+      "sha256": "7d97db96ee6d0c92f6648bcd547e14404383262ab385bba51c0e0e244815988a",
+      "size_bytes": 10771
     },
     "run_tables/petit-prince/petit-prince_sub-01_runs.tsv": {
-      "sha256": "222110036e19362fb0348728ef0eaacf6a864bfea82ce50a7c43599632385bfc",
-      "size_bytes": 15703
+      "sha256": "4c311dc3d783a3e6ce47ee6ac63ddde16b832cf1f35f235d251d1fe3acd4e133",
+      "size_bytes": 15631
     },
     "run_tables/petit-prince/petit-prince_sub-02_runs.tsv": {
-      "sha256": "574e82421ad8ca6b0beb7b1b4a3720709d63703490b913db41a10d0f30b6e90a",
-      "size_bytes": 15703
+      "sha256": "f7f45bbb77e3e58a607cfcf89f93de43704a10e9123ba1745d8b1e978bf502d7",
+      "size_bytes": 15631
     },
     "run_tables/petit-prince/petit-prince_sub-03_runs.tsv": {
-      "sha256": "6a5bb100990201caa17dd1fe3a84f6285d9f95eaf7bf24625f9530f0daffc65e",
-      "size_bytes": 15703
+      "sha256": "c57e23f3e60250a4a140b53d50c54b47c915392833cd5c1de9cab81784097c9a",
+      "size_bytes": 15631
     },
     "run_tables/petit-prince/petit-prince_sub-05_runs.tsv": {
-      "sha256": "0f642b6ae8feb8137804e06ce93acd9290fda2467ce9acaa69413264466e20e6",
-      "size_bytes": 15703
+      "sha256": "1f74a478fb32c99c8b8ba41f051af4db3faa7ab68faac3a2bf91607a36651dd3",
+      "size_bytes": 15631
     },
     "run_tables/petit-prince/petit-prince_sub-06_runs.tsv": {
-      "sha256": "bcda3bca89ab1d4ec931b42e91ac881cb0adbca06187ff47742b2ac2c1fd11ca",
-      "size_bytes": 13965
+      "sha256": "d626ef9d94351470716887eccbd4f522608490ab020fe6734bc58926b0cd27b2",
+      "size_bytes": 13901
     },
     "run_tables/retinotopy/retinotopy_sub-01_runs.tsv": {
-      "sha256": "be9f3a392f8d4c3afdaad87f3a10285f3b499807b7f9bffd3438c966898fc692",
-      "size_bytes": 14569
+      "sha256": "8d6089bb3d8d30dbd9b4d80b5a57e0063fc21e404f7ca62cdb478bdfc8d3bce8",
+      "size_bytes": 14497
     },
     "run_tables/retinotopy/retinotopy_sub-02_runs.tsv": {
-      "sha256": "773e7a73edf0a30d9326b46903d46aef70fe939fe7fea4936eeda606b33e4953",
-      "size_bytes": 14569
+      "sha256": "59b93458f8a199f6629a9651a0bac0ea8b2303ba1b123ddcc733f9e67f92f6f6",
+      "size_bytes": 14497
     },
     "run_tables/retinotopy/retinotopy_sub-03_runs.tsv": {
-      "sha256": "c460c31fd4f97700887b1174b8caed1d2b85204ab213d9cb7c1b470d5074e0ba",
-      "size_bytes": 12154
+      "sha256": "eb2e17f6a2ff82aaa48cb6752a484de4bb677d21a6935c7ea4066d1f344f0721",
+      "size_bytes": 12094
     },
     "run_tables/retinotopy/retinotopy_sub-05_runs.tsv": {
-      "sha256": "595ba1b344ad62988ea1c7b4e664409498884f04f09c7f5a3a4c1169b874b3d7",
-      "size_bytes": 12993
+      "sha256": "bc4b6236b5faa6c180396e9bb1939876dbb44674cc7eb5e3a80614bf8ae20845",
+      "size_bytes": 12929
     },
     "run_tables/shinobi/shinobi_sub-01_runs.tsv": {
-      "sha256": "b618a7a0b7ac573e7b653d47a43e5ecf3f2d841426558eb547120799cdd4881c",
-      "size_bytes": 51703
+      "sha256": "ecffa7261aad63cf518a867300292566ba33b213cd1c3784976cd266269750af",
+      "size_bytes": 51491
     },
     "run_tables/shinobi/shinobi_sub-02_runs.tsv": {
-      "sha256": "458f80377fc47101e9c067435bc0e08ec6ef29271cf3f5d2ec2bdcbea41875ad",
-      "size_bytes": 53654
+      "sha256": "6c1d989909c9e9f99769ab561bef9d57372a6a2f0396ea684ccd51490ae4407a",
+      "size_bytes": 53446
     },
     "run_tables/shinobi/shinobi_sub-04_runs.tsv": {
-      "sha256": "6dc64d0d18f5584c7bebf75d837a2ad97c129243080a4e50f99c30128132501f",
-      "size_bytes": 53882
+      "sha256": "3a03a6979dd16a0a8195d073c26bbb5731acfb2df60c99770441e8833f026b05",
+      "size_bytes": 53776
     },
     "run_tables/shinobi/shinobi_sub-06_runs.tsv": {
-      "sha256": "1073c3d40cae06267968dba6082fdaeaa9c4acdff9d0efb0728b6af95f1e07bf",
-      "size_bytes": 50726
+      "sha256": "c488c6af618fa4a13ecb3ef1f4be4bff2cf36c2f0ed39a43b39fa41a36ec20e4",
+      "size_bytes": 50548
     },
     "run_tables/things/things_sub-01_runs.tsv": {
-      "sha256": "175aebc95507c343193e7b1f11d2a8c5b470fd75d17f5e17e6ca6560631235e7",
-      "size_bytes": 185047
+      "sha256": "471200b0d97cd3653117df7328fc11ec32f0b6a0cfa40d7d2a9572f8aed96627",
+      "size_bytes": 184195
     },
     "run_tables/things/things_sub-02_runs.tsv": {
-      "sha256": "2e7af8c5e3188ff386a0fff70ef1cff2f476ab27bf660353285b84d99bcb4411",
-      "size_bytes": 185041
+      "sha256": "88761cfedfa2ac424105ca5bbe760f0c1d171082c6dd4cc2429777894ad9aaa2",
+      "size_bytes": 184189
     },
     "run_tables/things/things_sub-03_runs.tsv": {
-      "sha256": "d1d762a0e668672a64a9eebaf200fa2f4b2b71af4756b51333cf15d8f56bbd6a",
-      "size_bytes": 185071
+      "sha256": "700ce7006e2f56234b56383593aa3082d8e23c9c35420ba05e3ce571aaca4abc",
+      "size_bytes": 184219
     },
     "run_tables/things/things_sub-06_runs.tsv": {
-      "sha256": "bb3819bb4610a7414980898d032d5f62388eff645321b00d2f367612ef402444",
-      "size_bytes": 169377
+      "sha256": "38730b2a229ae2e4774493068e1b487872254e6e29b0fbbea984e9b632ada640",
+      "size_bytes": 168603
     },
     "run_tables/triplets/triplets_sub-01_runs.tsv": {
-      "sha256": "ab72d32c3f872a020866d9f41f808692c246346886c516f0f8107a6226cf7836",
-      "size_bytes": 81280
+      "sha256": "7af88bd163ece8aae628de9b7165f87dd9febb22ac73bb55cdebf802f5947469",
+      "size_bytes": 80974
     },
     "run_tables/triplets/triplets_sub-02_runs.tsv": {
-      "sha256": "1b0f24a34800a0923c1662a02b11a289ee59439250a7c6096144269f155a1bfc",
-      "size_bytes": 81322
+      "sha256": "6c7c86bd5fc8471261d0bbd9ff44dc9374be148323bf1e20ab91e0606171e981",
+      "size_bytes": 80998
     },
     "run_tables/triplets/triplets_sub-03_runs.tsv": {
-      "sha256": "6be34ccc6513a30f3cbd1cf3eeb3b6f574e4ff946bd3c7aed64d0c71a2f398ec",
-      "size_bytes": 81200
+      "sha256": "506464579c0dd31b39789a950db771e3a0aeaf523107539bc1014bce6f950804",
+      "size_bytes": 80894
     },
     "run_tables/triplets/triplets_sub-06_runs.tsv": {
-      "sha256": "bfa0c4416a6bcaf79c5226d7934b85cdae9ec752475fd1ae395726ff4398e2d8",
-      "size_bytes": 81182
+      "sha256": "f985f6b5ff20b6f97ee1d64f901d7f1426c43dbd4e6a1c184aad6739c3503ea8",
+      "size_bytes": 80858
     },
     "session_counts.tsv": {
       "sha256": "ca217ec000bbe065b3a37688df9bf72a38683f0cb30b170550ac8f8750f3710e",
@@ -618,10 +618,10 @@
       "size_bytes": 176248
     }
   },
-  "recorded_at": "2026-11-30T01:30:00+00:00",
+  "recorded_at": "2026-11-30T20:26:28+00:00",
   "repository": {
     "branch": "main",
-    "commit": "b4072dad59b1f15ee64dafc8c2d63ef1535b062a",
+    "commit": "f57eb35dde2fab595a15798a2f873a7c77ca30f1",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"

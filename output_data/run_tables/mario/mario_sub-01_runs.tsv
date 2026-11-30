@@ -6,8 +6,8 @@ ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	tsnr	True	MNI152NLin2009c
 ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_cneuromod2026	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_schaefer1000	True		True	True	False	False
-ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_voxel_mni	True		True	True	False	False
+ses-001	sub-01_ses-001_task-mario_run-01	mario	0.18666	ts_voxel_native	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	bold	True		True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -15,8 +15,8 @@ ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	tsnr	True	MNI152NLin2009c
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_cneuromod2026	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_schaefer1000	True		True	True	False	False
-ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_voxel_mni	True		True	True	False	False
+ses-001	sub-01_ses-001_task-mario_run-02	mario	0.18418	ts_voxel_native	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	bold	True		True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -24,8 +24,8 @@ ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	tsnr	True	MNI152NLin2009c
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_cneuromod2026	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_schaefer1000	True		True	True	False	False
-ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_voxel_mni	True		True	True	False	False
+ses-001	sub-01_ses-001_task-mario_run-03	mario	0.18832	ts_voxel_native	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	bold	True		True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -33,8 +33,8 @@ ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-001	sub-01_ses-001_task-mario_run-04	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	bold	True		True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -42,8 +42,8 @@ ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-002	sub-01_ses-002_task-mario_run-01	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	bold	True		True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -51,8 +51,8 @@ ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	tsnr	True	MNI152NLin2009c
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_cneuromod2026	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_schaefer1000	True		True	True	False	False
-ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_voxel_mni	True		True	True	False	False
+ses-002	sub-01_ses-002_task-mario_run-02	mario	0.18708	ts_voxel_native	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	bold	True		True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -60,8 +60,8 @@ ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	tsnr	True	MNI152NLin2009c
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_cneuromod2026	True		True	True	False	False
 ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_schaefer1000	True		True	True	False	False
-ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_voxel_mni	True		True	True	False	False
+ses-002	sub-01_ses-002_task-mario_run-03	mario	0.17756	ts_voxel_native	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	bold	True		True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -69,8 +69,8 @@ ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	tsnr	True	MNI152NLin2009c
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_voxel_mni	True		True	True	False	False
+ses-003	sub-01_ses-003_task-mario_run-01	mario	0.17839	ts_voxel_native	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	bold	True		True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -78,8 +78,8 @@ ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	tsnr	True	MNI152NLin2009c
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_voxel_mni	True		True	True	False	False
+ses-003	sub-01_ses-003_task-mario_run-02	mario	0.17921	ts_voxel_native	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	bold	True		True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -87,8 +87,8 @@ ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	tsnr	True	MNI152NLin2009c
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_voxel_mni	True		True	True	False	False
+ses-003	sub-01_ses-003_task-mario_run-03	mario	0.18501	ts_voxel_native	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	bold	True		True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -96,8 +96,8 @@ ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	tsnr	True	MNI152NLin2009c
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_voxel_mni	True		True	True	False	False
+ses-003	sub-01_ses-003_task-mario_run-04	mario	0.17549	ts_voxel_native	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	bold	True		True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -105,8 +105,8 @@ ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	tsnr	True	MNI152NLin2009c
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_cneuromod2026	True		True	True	False	False
 ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_schaefer1000	True		True	True	False	False
-ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_voxel_mni	True		True	True	False	False
+ses-003	sub-01_ses-003_task-mario_run-05	mario	0.18791	ts_voxel_native	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	bold	True		True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -114,8 +114,8 @@ ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	tsnr	True	MNI152NLin2009c
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_cneuromod2026	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_schaefer1000	True		True	True	False	False
-ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_voxel_mni	True		True	True	False	False
+ses-004	sub-01_ses-004_task-mario_run-01	mario	0.17921	ts_voxel_native	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	bold	True		True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -123,8 +123,8 @@ ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	tsnr	True	MNI152NLin2009c
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_cneuromod2026	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_schaefer1000	True		True	True	False	False
-ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_voxel_mni	True		True	True	False	False
+ses-004	sub-01_ses-004_task-mario_run-02	mario	0.18749	ts_voxel_native	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	bold	True		True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -132,8 +132,8 @@ ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	tsnr	True	MNI152NLin2009c
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_cneuromod2026	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_schaefer1000	True		True	True	False	False
-ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_voxel_mni	True		True	True	False	False
+ses-004	sub-01_ses-004_task-mario_run-03	mario	0.18501	ts_voxel_native	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	bold	True		True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -141,8 +141,8 @@ ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	tsnr	True	MNI152NLin2009c
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_cneuromod2026	True		True	True	False	False
 ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_schaefer1000	True		True	True	False	False
-ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_voxel_mni	True		True	True	False	False
+ses-004	sub-01_ses-004_task-mario_run-04	mario	0.19039	ts_voxel_native	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	bold	True		True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -150,8 +150,8 @@ ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	tsnr	True	MNI152NLin2009c
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_cneuromod2026	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_schaefer1000	True		True	True	False	False
-ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_voxel_mni	True		True	True	False	False
+ses-005	sub-01_ses-005_task-mario_run-01	mario	0.18998	ts_voxel_native	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	bold	True		True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -159,8 +159,8 @@ ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	tsnr	True	MNI152NLin2009cA
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_cneuromod2026	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_schaefer1000	True		True	True	False	False
-ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_voxel_mni	True		True	True	False	False
+ses-005	sub-01_ses-005_task-mario_run-02	mario	0.1908	ts_voxel_native	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	bold	True		True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -168,8 +168,8 @@ ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	tsnr	True	MNI152NLin2009cA
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_cneuromod2026	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_schaefer1000	True		True	True	False	False
-ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_voxel_mni	True		True	True	False	False
+ses-005	sub-01_ses-005_task-mario_run-03	mario	0.1759	ts_voxel_native	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	bold	True		True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -177,8 +177,8 @@ ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	tsnr	True	MNI152NLin2009c
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_cneuromod2026	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_schaefer1000	True		True	True	False	False
-ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_voxel_mni	True		True	True	False	False
+ses-005	sub-01_ses-005_task-mario_run-04	mario	0.19411	ts_voxel_native	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	bold	True		True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -186,8 +186,8 @@ ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	tsnr	True	MNI152NLin2009c
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_cneuromod2026	True		True	True	False	False
 ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_schaefer1000	True		True	True	False	False
-ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_voxel_mni	True		True	True	False	False
+ses-005	sub-01_ses-005_task-mario_run-05	mario	0.17259	ts_voxel_native	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	bold	True		True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -195,8 +195,8 @@ ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	tsnr	True	MNI152NLin2009cA
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_voxel_mni	True		True	True	False	False
+ses-006	sub-01_ses-006_task-mario_run-01	mario	0.2057	ts_voxel_native	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	bold	True		True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -204,8 +204,8 @@ ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	tsnr	True	MNI152NLin2009c
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_voxel_mni	True		True	True	False	False
+ses-006	sub-01_ses-006_task-mario_run-02	mario	0.18128	ts_voxel_native	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	bold	True		True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -213,8 +213,8 @@ ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	tsnr	True	MNI152NLin2009c
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_voxel_mni	True		True	True	False	False
+ses-006	sub-01_ses-006_task-mario_run-03	mario	0.17301	ts_voxel_native	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	bold	True		True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -222,8 +222,8 @@ ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	tsnr	True	MNI152NLin2009c
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_cneuromod2026	True		True	True	False	False
 ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_schaefer1000	True		True	True	False	False
-ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_voxel_mni	True		True	True	False	False
+ses-006	sub-01_ses-006_task-mario_run-04	mario	0.18708	ts_voxel_native	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	bold	True		True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -231,8 +231,8 @@ ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	tsnr	True	MNI152NLin2009c
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_voxel_mni	True		True	True	False	False
+ses-007	sub-01_ses-007_task-mario_run-01	mario	0.18294	ts_voxel_native	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	bold	True		True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -240,8 +240,8 @@ ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	tsnr	True	MNI152NLin2009c
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_voxel_mni	True		True	True	False	False
+ses-007	sub-01_ses-007_task-mario_run-02	mario	0.19122	ts_voxel_native	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	bold	True		True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -249,8 +249,8 @@ ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	tsnr	True	MNI152NLin2009c
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_voxel_mni	True		True	True	False	False
+ses-007	sub-01_ses-007_task-mario_run-03	mario	0.19204	ts_voxel_native	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	bold	True		True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -258,8 +258,8 @@ ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	tsnr	True	MNI152NLin2009c
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_voxel_mni	True		True	True	False	False
+ses-007	sub-01_ses-007_task-mario_run-04	mario	0.18873	ts_voxel_native	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	bold	True		True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -267,8 +267,8 @@ ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	tsnr	True	MNI152NLin2009c
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_cneuromod2026	True		True	True	False	False
 ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_schaefer1000	True		True	True	False	False
-ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_voxel_mni	True		True	True	False	False
+ses-007	sub-01_ses-007_task-mario_run-05	mario	0.17632	ts_voxel_native	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	bold	True		True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -276,8 +276,8 @@ ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	tsnr	True	MNI152NLin2009c
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_cneuromod2026	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_schaefer1000	True		True	True	False	False
-ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_voxel_mni	True		True	True	False	False
+ses-008	sub-01_ses-008_task-mario_run-01	mario	0.19122	ts_voxel_native	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	bold	True		True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -285,8 +285,8 @@ ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	tsnr	True	MNI152NLin2009c
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_cneuromod2026	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_schaefer1000	True		True	True	False	False
-ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_voxel_mni	True		True	True	False	False
+ses-008	sub-01_ses-008_task-mario_run-02	mario	0.18708	ts_voxel_native	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	bold	True		True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -294,8 +294,8 @@ ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	tsnr	True	MNI152NLin2009c
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_cneuromod2026	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_schaefer1000	True		True	True	False	False
-ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_voxel_mni	True		True	True	False	False
+ses-008	sub-01_ses-008_task-mario_run-03	mario	0.18128	ts_voxel_native	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	bold	True		True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -303,8 +303,8 @@ ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	tsnr	True	MNI152NLin2009c
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_cneuromod2026	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_schaefer1000	True		True	True	False	False
-ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_voxel_mni	True		True	True	False	False
+ses-008	sub-01_ses-008_task-mario_run-04	mario	0.18791	ts_voxel_native	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	bold	True		True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -312,8 +312,8 @@ ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	tsnr	True	MNI152NLin2009c
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_cneuromod2026	True		True	True	False	False
 ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_schaefer1000	True		True	True	False	False
-ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_voxel_mni	True		True	True	False	False
+ses-008	sub-01_ses-008_task-mario_run-05	mario	0.20074	ts_voxel_native	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	bold	True		True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -321,8 +321,8 @@ ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	tsnr	True	MNI152NLin2009c
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_cneuromod2026	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_schaefer1000	True		True	True	False	False
-ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_voxel_mni	True		True	True	False	False
+ses-009	sub-01_ses-009_task-mario_run-01	mario	0.18584	ts_voxel_native	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	bold	True		True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -330,8 +330,8 @@ ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	tsnr	True	MNI152NLin2009c
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_cneuromod2026	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_schaefer1000	True		True	True	False	False
-ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_voxel_mni	True		True	True	False	False
+ses-009	sub-01_ses-009_task-mario_run-02	mario	0.18377	ts_voxel_native	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	bold	True		True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -339,8 +339,8 @@ ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	tsnr	True	MNI152NLin2009c
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_cneuromod2026	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_schaefer1000	True		True	True	False	False
-ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_voxel_mni	True		True	True	False	False
+ses-009	sub-01_ses-009_task-mario_run-03	mario	0.19163	ts_voxel_native	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	bold	True		True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -348,8 +348,8 @@ ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	tsnr	True	MNI152NLin2009c
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_cneuromod2026	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_schaefer1000	True		True	True	False	False
-ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_voxel_mni	True		True	True	False	False
+ses-009	sub-01_ses-009_task-mario_run-04	mario	0.17921	ts_voxel_native	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	bold	True		True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -357,8 +357,8 @@ ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-009	sub-01_ses-009_task-mario_run-05	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	bold	True		True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -366,8 +366,8 @@ ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	tsnr	True	MNI152NLin2009c
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_cneuromod2026	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_schaefer1000	True		True	True	False	False
-ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_voxel_mni	True		True	True	False	False
+ses-010	sub-01_ses-010_task-mario_run-01	mario	0.18377	ts_voxel_native	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	bold	True		True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -375,8 +375,8 @@ ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	tsnr	True	MNI152NLin2009c
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_cneuromod2026	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_schaefer1000	True		True	True	False	False
-ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_voxel_mni	True		True	True	False	False
+ses-010	sub-01_ses-010_task-mario_run-02	mario	0.18791	ts_voxel_native	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	bold	True		True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -384,8 +384,8 @@ ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	tsnr	True	MNI152NLin2009c
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_cneuromod2026	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_schaefer1000	True		True	True	False	False
-ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_voxel_mni	True		True	True	False	False
+ses-010	sub-01_ses-010_task-mario_run-03	mario	0.17797	ts_voxel_native	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	bold	True		True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -393,8 +393,8 @@ ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	tsnr	True	MNI152NLin2009c
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_cneuromod2026	True		True	True	False	False
 ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_schaefer1000	True		True	True	False	False
-ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_voxel_mni	True		True	True	False	False
+ses-010	sub-01_ses-010_task-mario_run-04	mario	0.19494	ts_voxel_native	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	bold	True		True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -402,8 +402,8 @@ ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	tsnr	False		False	False	F
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_cneuromod2026	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_schaefer1000	True		True	True	False	False
-ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_voxel_mni	True		True	True	False	False
+ses-011	sub-01_ses-011_task-mario_run-01	mario	0.18542	ts_voxel_native	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	bold	True		True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -411,8 +411,8 @@ ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	tsnr	False		False	False	F
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_cneuromod2026	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_schaefer1000	True		True	True	False	False
-ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_voxel_mni	True		True	True	False	False
+ses-011	sub-01_ses-011_task-mario_run-02	mario	0.18708	ts_voxel_native	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	bold	True		True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -420,8 +420,8 @@ ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	tsnr	False		False	False	F
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_cneuromod2026	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_schaefer1000	True		True	True	False	False
-ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_voxel_mni	True		True	True	False	False
+ses-011	sub-01_ses-011_task-mario_run-03	mario	0.17094	ts_voxel_native	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	bold	True		True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -429,8 +429,8 @@ ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	tsnr	False		False	False	F
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_cneuromod2026	True		True	True	False	False
 ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_schaefer1000	True		True	True	False	False
-ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_voxel_mni	True		True	True	False	False
+ses-011	sub-01_ses-011_task-mario_run-04	mario	0.17839	ts_voxel_native	True		True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	bold	True		True	True	False	True
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -438,8 +438,8 @@ ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	tsnr	True	MNI152NLin2009c
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_cneuromod2026	True		True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_schaefer1000	True		True	True	False	False
-ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_voxel_mni	True		True	True	False	False
+ses-012	sub-01_ses-012_task-mario_run-01	mario	0.19536	ts_voxel_native	True		True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	bold	True		True	True	False	True
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -447,8 +447,8 @@ ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	tsnr	True	MNI152NLin2009c
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_cneuromod2026	True		True	True	False	False
 ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_schaefer1000	True		True	True	False	False
-ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_voxel_mni	True		True	True	False	False
+ses-012	sub-01_ses-012_task-mario_run-02	mario	0.18873	ts_voxel_native	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	bold	True		True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -456,8 +456,8 @@ ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	tsnr	True	MNI152NLin2009c
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_cneuromod2026	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_schaefer1000	True		True	True	False	False
-ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_voxel_mni	True		True	True	False	False
+ses-013	sub-01_ses-013_task-mario_run-03	mario	0.17549	ts_voxel_native	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	bold	True		True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -465,8 +465,8 @@ ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	tsnr	True	MNI152NLin2009c
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_cneuromod2026	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_schaefer1000	True		True	True	False	False
-ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_voxel_mni	True		True	True	False	False
+ses-013	sub-01_ses-013_task-mario_run-04	mario	0.18915	ts_voxel_native	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	bold	True		True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -474,8 +474,8 @@ ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-013	sub-01_ses-013_task-mario_run-05	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	bold	True		True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -483,8 +483,8 @@ ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	tsnr	True	MNI152NLin2009c
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_cneuromod2026	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_schaefer1000	True		True	True	False	False
-ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_voxel_mni	True		True	True	False	False
+ses-014	sub-01_ses-014_task-mario_run-01	mario	0.19825	ts_voxel_native	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	bold	True		True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -492,8 +492,8 @@ ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	tsnr	True	MNI152NLin2009c
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_cneuromod2026	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_schaefer1000	True		True	True	False	False
-ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_voxel_mni	True		True	True	False	False
+ses-014	sub-01_ses-014_task-mario_run-02	mario	0.18253	ts_voxel_native	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	bold	True		True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -501,8 +501,8 @@ ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	tsnr	True	MNI152NLin2009c
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_cneuromod2026	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_schaefer1000	True		True	True	False	False
-ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_voxel_mni	True		True	True	False	False
+ses-014	sub-01_ses-014_task-mario_run-03	mario	0.19246	ts_voxel_native	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	bold	True		True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -510,8 +510,8 @@ ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	tsnr	True	MNI152NLin2009c
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_cneuromod2026	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_schaefer1000	True		True	True	False	False
-ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_voxel_mni	True		True	True	False	False
+ses-014	sub-01_ses-014_task-mario_run-04	mario	0.18418	ts_voxel_native	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	bold	True		True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -519,8 +519,8 @@ ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	tsnr	True	MNI152NLin2009c
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_cneuromod2026	True		True	True	False	False
 ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_schaefer1000	True		True	True	False	False
-ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_voxel_mni	True		True	True	False	False
+ses-014	sub-01_ses-014_task-mario_run-05	mario	0.18253	ts_voxel_native	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	bold	True		True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -528,8 +528,8 @@ ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	tsnr	True	MNI152NLin2009c
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_cneuromod2026	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_schaefer1000	True		True	True	False	False
-ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_voxel_mni	True		True	True	False	False
+ses-015	sub-01_ses-015_task-mario_run-01	mario	0.17508	ts_voxel_native	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	bold	True		True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -537,8 +537,8 @@ ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	tsnr	True	MNI152NLin2009c
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_cneuromod2026	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_schaefer1000	True		True	True	False	False
-ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_voxel_mni	True		True	True	False	False
+ses-015	sub-01_ses-015_task-mario_run-02	mario	0.18377	ts_voxel_native	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	bold	True		True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -546,8 +546,8 @@ ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	tsnr	True	MNI152NLin2009c
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_cneuromod2026	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_schaefer1000	True		True	True	False	False
-ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_voxel_mni	True		True	True	False	False
+ses-015	sub-01_ses-015_task-mario_run-03	mario	0.18584	ts_voxel_native	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	bold	True		True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -555,8 +555,8 @@ ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	tsnr	True	MNI152NLin2009c
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_cneuromod2026	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_schaefer1000	True		True	True	False	False
-ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_voxel_mni	True		True	True	False	False
+ses-015	sub-01_ses-015_task-mario_run-04	mario	0.18046	ts_voxel_native	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	bold	True		True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -564,8 +564,8 @@ ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	tsnr	True	MNI152NLin2009c
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_cneuromod2026	True		True	True	False	False
 ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_schaefer1000	True		True	True	False	False
-ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_voxel_mni	True		True	True	False	False
+ses-015	sub-01_ses-015_task-mario_run-05	mario	0.17756	ts_voxel_native	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	bold	True		True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -573,8 +573,8 @@ ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	tsnr	True	MNI152NLin2009c
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_cneuromod2026	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_schaefer1000	True		True	True	False	False
-ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_voxel_mni	True		True	True	False	False
+ses-016	sub-01_ses-016_task-mario_run-01	mario	0.18046	ts_voxel_native	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	bold	True		True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -582,8 +582,8 @@ ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	tsnr	True	MNI152NLin2009c
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_cneuromod2026	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_schaefer1000	True		True	True	False	False
-ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_voxel_mni	True		True	True	False	False
+ses-016	sub-01_ses-016_task-mario_run-02	mario	0.18666	ts_voxel_native	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	bold	True		True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -591,8 +591,8 @@ ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	tsnr	True	MNI152NLin2009c
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_cneuromod2026	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_schaefer1000	True		True	True	False	False
-ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_voxel_mni	True		True	True	False	False
+ses-016	sub-01_ses-016_task-mario_run-03	mario	0.18459	ts_voxel_native	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	bold	True		True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -600,8 +600,8 @@ ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-016	sub-01_ses-016_task-mario_run-04	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	bold	True		True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -609,8 +609,8 @@ ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	tsnr	True	MNI152NLin2009c
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_cneuromod2026	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_schaefer1000	True		True	True	False	False
-ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_voxel_mni	True		True	True	False	False
+ses-017	sub-01_ses-017_task-mario_run-01	mario	0.17632	ts_voxel_native	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	bold	True		True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -618,8 +618,8 @@ ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	tsnr	True	MNI152NLin2009c
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_cneuromod2026	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_schaefer1000	True		True	True	False	False
-ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_voxel_mni	True		True	True	False	False
+ses-017	sub-01_ses-017_task-mario_run-02	mario	0.18915	ts_voxel_native	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	bold	True		True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -627,8 +627,8 @@ ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	tsnr	True	MNI152NLin2009c
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_cneuromod2026	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_schaefer1000	True		True	True	False	False
-ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_voxel_mni	True		True	True	False	False
+ses-017	sub-01_ses-017_task-mario_run-03	mario	0.18335	ts_voxel_native	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	bold	True		True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -636,8 +636,8 @@ ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	tsnr	True	MNI152NLin2009c
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_cneuromod2026	True		True	True	False	False
 ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_schaefer1000	True		True	True	False	False
-ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_voxel_mni	True		True	True	False	False
+ses-017	sub-01_ses-017_task-mario_run-04	mario	0.18749	ts_voxel_native	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	bold	True		True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -645,8 +645,8 @@ ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	tsnr	True	MNI152NLin2009c
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_cneuromod2026	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_schaefer1000	True		True	True	False	False
-ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_voxel_mni	True		True	True	False	False
+ses-018	sub-01_ses-018_task-mario_run-01	mario	0.17383	ts_voxel_native	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	bold	True		True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -654,8 +654,8 @@ ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	tsnr	True	MNI152NLin2009c
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_cneuromod2026	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_schaefer1000	True		True	True	False	False
-ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_voxel_mni	True		True	True	False	False
+ses-018	sub-01_ses-018_task-mario_run-02	mario	0.17383	ts_voxel_native	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	bold	True		True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -663,8 +663,8 @@ ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	tsnr	True	MNI152NLin2009c
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_cneuromod2026	True		True	True	False	False
 ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_schaefer1000	True		True	True	False	False
-ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_voxel_mni	True		True	True	False	False
+ses-018	sub-01_ses-018_task-mario_run-03	mario	0.18253	ts_voxel_native	True		True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	bold	True		True	True	False	True
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -672,8 +672,8 @@ ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	tsnr	True	MNI152NLin2009c
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_cneuromod2026	True		True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_schaefer1000	True		True	True	False	False
-ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_voxel_mni	True		True	True	False	False
+ses-019	sub-01_ses-019_task-mario_run-01	mario	0.18459	ts_voxel_native	True		True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	bold	True		True	True	False	True
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -681,8 +681,8 @@ ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	tsnr	True	MNI152NLin2009c
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_cneuromod2026	True		True	True	False	False
 ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_schaefer1000	True		True	True	False	False
-ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_voxel_mni	True		True	True	False	False
+ses-019	sub-01_ses-019_task-mario_run-02	mario	0.18253	ts_voxel_native	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	bold	True		True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -690,8 +690,8 @@ ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	tsnr	True	MNI152NLin2009c
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_cneuromod2026	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_schaefer1000	True		True	True	False	False
-ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_voxel_mni	True		True	True	False	False
+ses-020	sub-01_ses-020_task-mario_run-01	mario	0.17921	ts_voxel_native	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	bold	True		True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -699,8 +699,8 @@ ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	tsnr	True	MNI152NLin2009c
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_cneuromod2026	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_schaefer1000	True		True	True	False	False
-ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_voxel_mni	True		True	True	False	False
+ses-020	sub-01_ses-020_task-mario_run-02	mario	0.17921	ts_voxel_native	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	bold	True		True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -708,8 +708,8 @@ ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	tsnr	True	MNI152NLin2009cA
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_cneuromod2026	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_schaefer1000	True		True	True	False	False
-ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_voxel_mni	True		True	True	False	False
+ses-020	sub-01_ses-020_task-mario_run-03	mario	0.1788	ts_voxel_native	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	bold	True		True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -717,8 +717,8 @@ ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	tsnr	True	MNI152NLin2009c
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_cneuromod2026	True		True	True	False	False
 ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_schaefer1000	True		True	True	False	False
-ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_voxel_mni	True		True	True	False	False
+ses-020	sub-01_ses-020_task-mario_run-04	mario	0.18584	ts_voxel_native	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	bold	True		True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -726,8 +726,8 @@ ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	tsnr	True	MNI152NLin2009c
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_cneuromod2026	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_schaefer1000	True		True	True	False	False
-ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_voxel_mni	True		True	True	False	False
+ses-021	sub-01_ses-021_task-mario_run-01	mario	0.19784	ts_voxel_native	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	bold	True		True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -735,8 +735,8 @@ ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	tsnr	True	MNI152NLin2009c
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	physprep	True	PPG=Pass;ECG=Fail;EDA=Pass;RSP=Pass	True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_cneuromod2026	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_schaefer1000	True		True	True	False	False
-ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_voxel_mni	True		True	True	False	False
+ses-021	sub-01_ses-021_task-mario_run-02	mario	0.18584	ts_voxel_native	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	bold	True		True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -744,8 +744,8 @@ ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	tsnr	True	MNI152NLin2009c
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_cneuromod2026	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_schaefer1000	True		True	True	False	False
-ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_voxel_mni	True		True	True	False	False
+ses-021	sub-01_ses-021_task-mario_run-03	mario	0.19287	ts_voxel_native	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	bold	True		True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	physio	True	PPG;ECG;EDA;RSP	True	True	False	True
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	fmriprep	True	MNI152NLin2009cAsym;T1w	True	True	False	False
@@ -753,5 +753,5 @@ ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	tsnr	True	MNI152NLin2009c
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	physprep	True	PPG=Pass;ECG=Fail;EDA=Fail;RSP=Pass	True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_cneuromod2026	True		True	True	False	False
 ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_schaefer1000	True		True	True	False	False
-ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
-ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
+ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_voxel_mni	True		True	True	False	False
+ses-021	sub-01_ses-021_task-mario_run-04	mario	0.18004	ts_voxel_native	True		True	True	False	False

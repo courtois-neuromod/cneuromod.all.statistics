@@ -5,21 +5,21 @@
       "declared_source": "../cneuromod.all",
       "exists": true,
       "git": {
-        "branch": "HEAD",
-        "commit": "1748236b54d6132b378ff93a326060b3ac93f246",
+        "branch": "main",
+        "commit": "77f897654011f281105044e5e4e81ad8997363f2",
         "dirty": null,
         "remote": "https://github.com/courtois-neuromod/cneuromod.all",
-        "toplevel": "/home/pbellec/git/cneuromod.paper/source_data/cneuromod.all"
+        "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all"
       },
       "is_symlink": true,
       "mode": "symlink",
-      "mtime": "2026-10-25T20:28:23+00:00",
+      "mtime": "2026-11-30T19:08:42+00:00",
       "path": "source_data/cneuromod.all",
-      "resolved_path": "/home/pbellec/git/cneuromod.paper/source_data/cneuromod.all",
+      "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
       "sha256": null,
       "size_bytes": null
     }
   },
-  "recorded_at": "2026-10-26T18:58:34+00:00",
+  "recorded_at": "2026-11-30T20:26:17+00:00",
   "schema": "airoh/manifest/1"
 }
