@@ -221,14 +221,14 @@ wheels = [
 
 [[package]]
 name = "airoh"
-version = "0.5.0"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "invoke" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f1/94/b8651b7efe7d6cca691b31b63c950c65ad0b8a06b0b869c23378221e719a/airoh-0.5.0.tar.gz", hash = "sha256:0d5827048d4b271681f43d47b8f60eb1462cb80e2c71bab4b1e724c4fb5c9d86", size = 47984, upload-time = "2026-08-04T13:02:43.467Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/66/b0/17c610af3fde2f831655e6c810b4e8c7453182d3854fcaef1e05a0db90ed/airoh-0.6.0.tar.gz", hash = "sha256:5adda2d1833c6f6785b2f689ddcec8536d6e932abc9440d92f91558ff702a92e", size = 48201, upload-time = "2026-11-30T16:33:05.95Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0d/85/dfab7e52494ce2a7a3bee8d8ba7b14c65a6dbb9df7fae1df3062c2b3a30a/airoh-0.5.0-py3-none-any.whl", hash = "sha256:6132e7f15603213a4513b7a4652837e8595ecc011ce671f03c7ce1de008e1d5a", size = 36946, upload-time = "2026-08-04T13:02:41.965Z" },
+    { url = "https://files.pythonhosted.org/packages/80/da/896fc49439d6603d357655c3bb6e36fa81a6b78e5e5bf691fc0ee12fdf43/airoh-0.6.0-py3-none-any.whl", hash = "sha256:2ae88e813271fbce527559cc3928fad9d2a300eceb3b97b564e965a8ceb36408", size = 37064, upload-time = "2026-11-30T16:33:04.868Z" },
 ]
 
 [package.optional-dependencies]
@@ -661,7 +661,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "airoh", extras = ["datalad"], specifier = ">=0.5.0" },
+    { name = "airoh", extras = ["datalad"], specifier = ">=0.6.0" },
     { name = "h5py", specifier = ">=3.16.0" },
     { name = "invoke" },
     { name = "jsonschema", specifier = ">=4.0" },
