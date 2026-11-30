@@ -120,8 +120,9 @@ class DatasetAssets:
     """All the per-dataset lookups needed to fill the rows of any of its subjects."""
 
     def __init__(self, cneuromod_all_dir: Path, dataset: str, annex_dir: Path,
-                 ts_index: pd.DataFrame, atlases: list[str], labels: list[str]):
+                 ts_index: pd.DataFrame, atlases: list[str], labels: list[str], embargoed: bool = False):
         self.dataset, self.labels, self.atlases = dataset, labels, atlases
+        self.embargoed = embargoed
         root = cneuromod_all_dir / dataset
         bids = root / "bids"
 
@@ -228,7 +229,7 @@ class DatasetAssets:
                 continue
             runs, held = entry
             if runs is None:
-                add(f"ts_{atlas}", NA, "h5 not indexed", None)
+                add(f"ts_{atlas}", NA, "embargoed" if self.embargoed else "h5 not indexed", None)
             else:
                 add(f"ts_{atlas}", canon in runs, "", held)
         return out

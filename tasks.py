@@ -128,7 +128,8 @@ def fetch_annex_locations(c, dataset=None):
 def fetch_timeseries_index(c, dataset=None, atlas=None):
     """List the runs held by each timeseries h5 (local content, else ranged reads from S3).
 
-    S3 access needs AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY in the environment.
+    S3 access needs AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY in the environment
+    (and optionally CNEUROMOD_EMBARGO_S3_ACCESS_KEY / _SECRET_KEY for embargoed datasets).
     Files whose annex key is unchanged since the last index are skipped.
     """
     import pandas as pd
@@ -139,7 +140,8 @@ def fetch_timeseries_index(c, dataset=None, atlas=None):
     names = {n.strip() for n in dataset.split(",")} if dataset else None
     previous = (pd.read_csv(out_file, sep="\t", keep_default_na=False, dtype={"session": str})
                 if out_file.exists() else pd.DataFrame(columns=COLUMNS))
-    index = build_index(_cneuromod_dir(c), atlases, names, previous)
+    index = build_index(_cneuromod_dir(c), atlases, names, previous,
+                        set(c.config.get("timeseries_embargoed", [])))
     index.to_csv(out_file, sep="\t", index=False)
     print(f"Saved {len(index)} timeseries runs to {out_file.name}")
 
@@ -302,7 +304,8 @@ def run_run_tables(c, dataset=None, subject=None, smoke=False):
             print(f"Skipping run-run-tables for {name} (no tables to build)")
             continue
         assets = DatasetAssets(cneuromod_all_dir, name, source_dir / "annex_locations",
-                               ts_index, atlases, labels)
+                               ts_index, atlases, labels,
+                               embargoed=name in set(c.config.get("timeseries_embargoed", [])))
         for sub in todo:
             df = build_run_table(assets, sub)
             out = table_path(output_dir, name, sub)
