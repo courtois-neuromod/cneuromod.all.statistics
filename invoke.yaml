@@ -73,3 +73,9 @@ release_remotes:
 
 # Atlases of the timeseries/ subdatasets, one h5 per subject x atlas.
 timeseries_atlases: [cneuromod2026, schaefer1000, voxel_mni, voxel_native]
+
+# Datasets whose timeseries are held back (Algonauts validation sets, ~mid-2027).
+# The bot key cannot read them, so they are reported as embargoed rather than
+# failed. Remove an entry once the dataset is released. A key with access can be
+# supplied via CNEUROMOD_EMBARGO_S3_ACCESS_KEY / CNEUROMOD_EMBARGO_S3_SECRET_KEY.
+timeseries_embargoed: [mario3, mariostars, ood]
