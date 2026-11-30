@@ -343,7 +343,7 @@ ses-012	sub-02_ses-012_task-mario3_run-01	mario3	0.13369	ts_voxel_mni	NA	h5 not 
 ses-012	sub-02_ses-012_task-mario3_run-01	mario3	0.13369	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
 ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	bold	True		True	False	False	True
 ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	physio	NA		NA	NA	NA	NA
-ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	fmriprep	True	MNI152NLin2009cAsym;T1w	True	False	False	False
+ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	fmriprep	False		False	False	False	False
 ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	tsnr	True	MNI152NLin2009cAsym;T1w	True	False	False	False
 ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	physprep	NA		NA	NA	NA	NA
 ses-012	sub-02_ses-012_task-mario3_run-02	mario3	0.15272	ts_cneuromod2026	NA	h5 not indexed	NA	NA	NA	NA

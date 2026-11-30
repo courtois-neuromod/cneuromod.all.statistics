@@ -44,7 +44,7 @@ ses-001	sub-01_ses-001_task-passepartout1	passepartout1	0.17466	ts_cneuromod2026
 ses-001	sub-01_ses-001_task-passepartout1	passepartout1	0.17466	ts_schaefer1000	NA	h5 not indexed	NA	NA	NA	NA
 ses-001	sub-01_ses-001_task-passepartout1	passepartout1	0.17466	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
 ses-001	sub-01_ses-001_task-passepartout1	passepartout1	0.17466	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
-ses-001	sub-01_ses-001_task-passepartout2	passepartout2	0.18046	bold	True		False	False	False	True
+ses-001	sub-01_ses-001_task-passepartout2	passepartout2	0.18046	bold	True		False	True	False	True
 ses-001	sub-01_ses-001_task-passepartout2	passepartout2	0.18046	physio	NA		NA	NA	NA	NA
 ses-001	sub-01_ses-001_task-passepartout2	passepartout2	0.18046	fmriprep	True	MNI152NLin2009cAsym;T1w	True	False	False	False
 ses-001	sub-01_ses-001_task-passepartout2	passepartout2	0.18046	tsnr	True	MNI152NLin2009cAsym;T1w	True	False	False	False

@@ -370,11 +370,11 @@ ses-009	sub-04_ses-009_task-shinobi_run-01	shinobi	0.19246	ts_voxel_mni	NA	h5 no
 ses-009	sub-04_ses-009_task-shinobi_run-01	shinobi	0.19246	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	bold	True		True	False	False	True
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	physio	True	PPG;ECG;EDA;RSP	True	False	False	True
-ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	fmriprep	True	MNI152NLin2009cAsym;T1w	True	False	True	True
+ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	fmriprep	False		False	False	False	False
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	tsnr	True	MNI152NLin2009cAsym;T1w	True	False	False	False
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	physprep	True	PPG=Pass;ECG=Pass;EDA=Pass;RSP=Pass	True	False	False	False
-ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_cneuromod2026	True		True	False	False	False
-ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_schaefer1000	True		True	False	False	False
+ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_cneuromod2026	False		False	False	False	False
+ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_schaefer1000	False		False	False	False	False
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_voxel_mni	NA	h5 not indexed	NA	NA	NA	NA
 ses-009	sub-04_ses-009_task-shinobi_run-02	shinobi	0.19784	ts_voxel_native	NA	h5 not indexed	NA	NA	NA	NA
 ses-009	sub-04_ses-009_task-shinobi_run-03	shinobi	0.19287	bold	True		True	False	False	True
