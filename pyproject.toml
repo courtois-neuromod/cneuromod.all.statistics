@@ -3,7 +3,7 @@ name = "cneuromod-all-statistics"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "airoh[datalad]>=0.5.0",
+    "airoh[datalad]>=0.6.0",
     "invoke",
     "requests",
     "jupyter>=1.0",
