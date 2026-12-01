@@ -1,5 +1,5 @@
 {
-  "command": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics/.venv/bin/invoke refresh --source /home/runner/work/cneuromod.all/cneuromod.all --allow-drop",
+  "command": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics/.venv/bin/invoke refresh --source /home/runner/work/cneuromod.all/cneuromod.all",
   "environment": {
     "lockfiles": {
       "requirements.txt": "b93eb0e7a1ba4587440cf1286a5b1869ebfc65058e353cd63fc09e848244cdaa",
@@ -18,24 +18,24 @@
       "requests": "2.33.1",
       "s3fs": "2026.9.0"
     },
-    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
     "python": "3.12.16"
   },
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "77f897654011f281105044e5e4e81ad8997363f2",
+        "commit": "c66a1f9165708658cb37a72a00a05dcdda3dfa0f",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "1e7a295e87b2409644afa4fd7731e5c7b51f858f3cac8aa93a720f53339279d6"
+    "manifest_sha256": "b4408d049376e6d8760ce5071443fb26894c0dd9e983683a55b80831c32897c8"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "c5d82b630290ac960ac56700c022ffffa08cd7aceb9ae266538f25eca33d98ad",
-      "size_bytes": 13834
+      "sha256": "03d79d6db8d9be100bd3676648b21ab999aa7a1c97bcee4ec9144489f94a5cf5",
+      "size_bytes": 13752
     },
     "cneuromod_maturity.csv": {
       "sha256": "8f3ab16f3c08be7be1a6a5d355a8b51c5b11172dd59d1c9b382455dd0effe8dc",
@@ -618,10 +618,10 @@
       "size_bytes": 176248
     }
   },
-  "recorded_at": "2026-11-30T20:26:28+00:00",
+  "recorded_at": "2026-12-01T01:35:08+00:00",
   "repository": {
     "branch": "main",
-    "commit": "f57eb35dde2fab595a15798a2f873a7c77ca30f1",
+    "commit": "402baf444bec9b4cbb029777c814b92c79b35d89",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"
