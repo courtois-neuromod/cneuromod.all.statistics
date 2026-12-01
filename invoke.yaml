@@ -68,8 +68,6 @@ verify:
 release_remotes:
   s3unf: ["s3unf.*", "unfs3.*", "s3.cneuromod.*"]
   conp: ["conp-ria-storage", "conp-ria-storage-http"]
-  narval: ["ria-narval-storage"]
-  sequoia: ["ria-sequoia-storage*"]
 
 # Atlases of the timeseries/ subdatasets, one h5 per subject x atlas.
 timeseries_atlases: [cneuromod2026, schaefer1000, voxel_mni, voxel_native]
