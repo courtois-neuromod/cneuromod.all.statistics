@@ -171,7 +171,7 @@
     },
     "mario3": {
       "bids": {
-        "annex": "243bd043996e4adb7ff0745ddddc18a2991cce99",
+        "annex": "20debaf99e08c79cae9831497caf92620013a3e8",
         "head": "8a1562dca8a7a6e9feed3b85dc056d5fd0235ad7"
       },
       "fmriprep": {
@@ -195,7 +195,7 @@
     },
     "mariostars": {
       "bids": {
-        "annex": "01b3808ee590ecd3ce23cebcfca02d410dcefb23",
+        "annex": "c7fe2913522c7acb1c3b652b79d786c7e4d25610",
         "head": "78d30171688b01f1c0bfb4851340bd01d5b17c1a"
       },
       "fmriprep": {
@@ -400,6 +400,6 @@
       }
     }
   },
-  "recorded_at": "2026-12-01T01:56:48+00:00",
+  "recorded_at": "2026-12-01T01:58:36+00:00",
   "schema": 1
 }
