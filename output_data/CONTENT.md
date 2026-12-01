@@ -158,8 +158,8 @@ every run — that churn is the record doing its job, not a bug.
 
 Written by `invoke refresh`: the remote `HEAD` and `git-annex` commits of every
 dataset's bids, physprep, fmriprep, tsnr and timeseries subdatasets as of its last
-rebuild, plus a hash of the pipeline code (`tasks.py`, `analysis/`, `dashboard/`,
-`invoke.yaml`, `uv.lock`). `invoke check-fresh` compares it with the remotes to
+rebuild, plus a hash of the pipeline code (`tasks.py`, `analysis/`,
+`invoke.yaml`). `invoke check-fresh` compares it with the remotes to
 list the stale datasets; a missing file makes every dataset stale.
 
 ## `run_tables/`, `completeness_summary.tsv`

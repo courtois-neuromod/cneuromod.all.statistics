@@ -12,7 +12,10 @@ from pathlib import Path
 
 SCHEMA = 1
 KINDS = ("bids", "physprep", "fmriprep", "tsnr", "timeseries")
-CODE_PATHS = ("tasks.py", "analysis", "dashboard", "invoke.yaml", "uv.lock")
+# What the heavy tier (fetches, index, run tables) depends on. The dashboard template
+# and the lockfile are left out on purpose: the dashboard is rebuilt on every refresh
+# and a dependency bump alone should not force a full rebuild.
+CODE_PATHS = ("tasks.py", "analysis", "invoke.yaml")
 STATE_FILE = "SOURCE_STATE.json"
 
 
@@ -130,3 +133,8 @@ def regressions(before, after, datasets):
             if new.loc[idx, col] < old.loc[idx, col]:
                 out.append(f"{idx[0]}/{idx[1]} {col}: {int(old.loc[idx, col])} -> {int(new.loc[idx, col])}")
     return out
+
+
+def regressed_datasets(drops):
+    """Datasets named by the lines `regressions` returns (each starts `dataset/asset ...`)."""
+    return sorted({line.split("/", 1)[0] for line in drops})

@@ -47,7 +47,7 @@ def test_state_roundtrip(tmp_path):
 def test_code_hash(tmp_path):
     for p in fr.CODE_PATHS:
         (tmp_path / p).parent.mkdir(exist_ok=True)
-        if p in ("analysis", "dashboard"):
+        if p == "analysis":
             (tmp_path / p).mkdir()
             (tmp_path / p / "f").write_text("1")
         else:
@@ -70,3 +70,14 @@ def test_regressions():
     assert fr.regressions(before, after, ["floc"]) == ["floc/bold n_on_s3unf: 15 -> 13"]
     assert fr.regressions(before, before, ["floc", "hcptrt"]) == []
     assert len(fr.regressions(before, after.iloc[:0], ["floc"])) == 2
+
+
+def test_code_paths_ignore_lockfile_and_dashboard():
+    assert "uv.lock" not in fr.CODE_PATHS and "dashboard" not in fr.CODE_PATHS
+
+
+def test_regressed_datasets():
+    drops = ["mutemusic/complete n_on_conp: 84 -> 77", "mutemusic/bold n_judged: 5 -> 4",
+             "floc/bold n_on_s3unf: 15 -> 13"]
+    assert fr.regressed_datasets(drops) == ["floc", "mutemusic"]
+    assert fr.regressed_datasets([]) == []

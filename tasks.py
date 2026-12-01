@@ -535,15 +535,34 @@ def refresh(c, source=None, dataset=None, allow_drop=False):
     run_completeness_summary(c)
     run_dashboard(c)
 
+    held = set()
     if before is not None and stale and not allow_drop:
         drops = fr.regressions(before, pd.read_csv(summary_file, sep="\t"), list(stale))
-        if drops:
-            raise SystemExit("Refusing to record a regression (use --allow-drop to accept):\n  "
-                             + "\n  ".join(drops))
+        held = set(fr.regressed_datasets(drops))
+        if held:
+            # Keep the committed tables and state of regressing datasets; record the rest.
+            for name in sorted(held):
+                clean_run_tables(c, dataset=name)
+                restored = c.run(f"git checkout HEAD -- {output_dir / 'run_tables' / name}",
+                                 warn=True, hide=True)
+                if restored.failed:
+                    raise SystemExit("Refusing to record a regression (use --allow-drop to accept):\n  "
+                                     + "\n  ".join(drops))
+            clean_completeness_summary(c)
+            clean_dashboard(c)
+            run_completeness_summary(c)
+            run_dashboard(c)
+            msg = ("Held back (kept previous tables and state; use --allow-drop to accept):\n  "
+                   + "\n  ".join(drops))
+            print(msg)
+            print(f"::warning title=Completeness regression::{', '.join(sorted(held))} held back")
 
-    if stale:
+    fresh = {d for d in stale if d not in held}
+    if fresh or held:
         recorded = fr.read_state(output_dir)["datasets"]
-        recorded.update({d: heads[d] for d in stale})
+        recorded.update({d: heads[d] for d in fresh})
+        for name in held:  # no recorded state: stays stale until accepted or fixed
+            recorded.pop(name, None)
         fr.write_state(output_dir, code, {d: v for d, v in recorded.items() if d in heads})
     if stale or _outputs_changed(output_dir):
         record_run(c, tasks="refresh")
