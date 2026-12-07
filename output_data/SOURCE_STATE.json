@@ -46,7 +46,7 @@
     "friends": {
       "bids": {
         "annex": "6287e514ef0dff06a79b2d3a91ec654c66cc758e",
-        "head": "25d12dc33de3ac3aae511a92c059a558bf2e977b"
+        "head": "f61ce6c374fbfcfa7ac9d8d871a3ee30b4f90958"
       },
       "fmriprep": {
         "annex": "ecc550f50c7e2549a8a3c07763c80086a0cd03c5",
@@ -400,6 +400,6 @@
       }
     }
   },
-  "recorded_at": "2026-12-01T01:58:36+00:00",
+  "recorded_at": "2026-12-07T18:38:53+00:00",
   "schema": 1
 }
