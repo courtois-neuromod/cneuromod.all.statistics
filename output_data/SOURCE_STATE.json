@@ -149,7 +149,7 @@
     },
     "mario": {
       "bids": {
-        "annex": "245112c432fb1b893a6ea346bec10f636dafb579",
+        "annex": "3d885352770867bad2d332276fbd617be670e98d",
         "head": "7f74b5b8c625b42576ee605e5547dd82f334819e"
       },
       "fmriprep": {
@@ -161,8 +161,8 @@
         "head": "2eb2670d79c89595f3d1fe89d53714c5d414b3dc"
       },
       "timeseries": {
-        "annex": "cc6fda11f8c72d0b1bfd0af39f93b430cf47894c",
-        "head": "eaa935edc717eaa55b05746d9fd410cd616d0803"
+        "annex": "edc2c50a0254a623f8cf756478cc7c66e641d7a9",
+        "head": "dbe5a09c74602ab2fbd580d7ce74331914a605a2"
       },
       "tsnr": {
         "annex": "34f0f9d69e0f9f13a6e191aa99eb0ed750057d88",
@@ -171,7 +171,7 @@
     },
     "mario3": {
       "bids": {
-        "annex": "c73a150b80b1e682e1fe824188c20e9418bcda66",
+        "annex": "ed23482a535731cd63d3b766e197a03518d2faa7",
         "head": "8a1562dca8a7a6e9feed3b85dc056d5fd0235ad7"
       },
       "fmriprep": {
@@ -179,7 +179,7 @@
         "head": "7ffe3e7d9dc17952424f46cda65f2e78c5420aaf"
       },
       "timeseries": {
-        "annex": "00d1fab5682e22896c22773f6a56e78392f6a864",
+        "annex": "9eed09ec1418f6ec7a2b37b3cc298f915f19bcdd",
         "head": "f990be78cbf9297fef570874fb3be4250cf4d8b1"
       },
       "tsnr": {
@@ -195,7 +195,7 @@
     },
     "mariostars": {
       "bids": {
-        "annex": "09c01156fdabb578e3223ab0f7e90f1185405582",
+        "annex": "2be1ed9791395901f237c1460d1c0ae01fefa611",
         "head": "78d30171688b01f1c0bfb4851340bd01d5b17c1a"
       },
       "fmriprep": {
@@ -343,7 +343,7 @@
     },
     "shinobi": {
       "bids": {
-        "annex": "126054538d4743060c240238995ba46bcc8fdf30",
+        "annex": "fa7e8da2802995b973bbed506414f5d7d98621cd",
         "head": "e4bbe1728125f27eab8e8b1b083972d732373898"
       },
       "fmriprep": {
@@ -355,7 +355,7 @@
         "head": "b0cacf65e29d834581bfdad5120badb75fec8182"
       },
       "timeseries": {
-        "annex": "8a66fb80824a3032c762929553452f86d12efa68",
+        "annex": "8fa1b2d4abaf618429582a1cb017d427b4d27f42",
         "head": "7636ea26680b8fd50a27f2a609049020cc0d6100"
       },
       "tsnr": {
@@ -400,6 +400,6 @@
       }
     }
   },
-  "recorded_at": "2026-12-10T15:00:10+00:00",
+  "recorded_at": "2026-12-11T03:41:42+00:00",
   "schema": 1
 }
