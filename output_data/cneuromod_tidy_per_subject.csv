@@ -144,7 +144,7 @@ mario,Videogames,Task content,#538135,Rest,tasks.resting_state.per_subject_h,h,
 mario,Videogames,Task content,#538135,Controlled,tasks.controlled.per_subject_h,h,
 mario,Videogames,Task content,#538135,Games,tasks.game.per_subject_h,h,18.4
 mario,Videogames,Task content,#538135,Contrasts,tasks.contrasts.per_subject,#,
-mario,Videogames,Physiology,#7030A0,ECG,physiology.ecg.per_subject_h,h,9.1
+mario,Videogames,Physiology,#7030A0,ECG,physiology.ecg.per_subject_h,h,9.0
 mario,Videogames,Physiology,#7030A0,Resp.,physiology.respiration.per_subject_h,h,18.2
 mario,Videogames,Physiology,#7030A0,PPG,physiology.plethysmograph.per_subject_h,h,13.6
 mario,Videogames,Physiology,#7030A0,EDA,physiology.eda.per_subject_h,h,17.4
@@ -299,20 +299,20 @@ retinotopy,Functional localizers,Physiology,#7030A0,Resp.,physiology.respiration
 retinotopy,Functional localizers,Physiology,#7030A0,PPG,physiology.plethysmograph.per_subject_h,h,
 retinotopy,Functional localizers,Physiology,#7030A0,EDA,physiology.eda.per_subject_h,h,
 retinotopy,Functional localizers,Physiology,#7030A0,Eye,physiology.eye_tracking.per_subject_h,h,
-shinobi,Videogames,Brain,#4472C4,fMRI,neuroimaging.fmri.per_subject_h,h,10.4
+shinobi,Videogames,Brain,#4472C4,fMRI,neuroimaging.fmri.per_subject_h,h,10.0
 shinobi,Videogames,Task content,#538135,Images,tasks.images.per_subject_unique,#img,
-shinobi,Videogames,Task content,#538135,Video,tasks.video.per_subject_unique,h,10.4
-shinobi,Videogames,Task content,#538135,Audio,tasks.audio.per_subject_unique,h,10.4
+shinobi,Videogames,Task content,#538135,Video,tasks.video.per_subject_unique,h,10.0
+shinobi,Videogames,Task content,#538135,Audio,tasks.audio.per_subject_unique,h,10.0
 shinobi,Videogames,Task content,#538135,Speech,tasks.speech_listening.per_subject_unique,h,
 shinobi,Videogames,Task content,#538135,Text,tasks.text_reading.per_subject_unique,h,
 shinobi,Videogames,Task content,#538135,Rest,tasks.resting_state.per_subject_h,h,
 shinobi,Videogames,Task content,#538135,Controlled,tasks.controlled.per_subject_h,h,
-shinobi,Videogames,Task content,#538135,Games,tasks.game.per_subject_h,h,10.4
+shinobi,Videogames,Task content,#538135,Games,tasks.game.per_subject_h,h,10.0
 shinobi,Videogames,Task content,#538135,Contrasts,tasks.contrasts.per_subject,#,
-shinobi,Videogames,Physiology,#7030A0,ECG,physiology.ecg.per_subject_h,h,5.9
-shinobi,Videogames,Physiology,#7030A0,Resp.,physiology.respiration.per_subject_h,h,9.8
-shinobi,Videogames,Physiology,#7030A0,PPG,physiology.plethysmograph.per_subject_h,h,8.6
-shinobi,Videogames,Physiology,#7030A0,EDA,physiology.eda.per_subject_h,h,10.1
+shinobi,Videogames,Physiology,#7030A0,ECG,physiology.ecg.per_subject_h,h,5.8
+shinobi,Videogames,Physiology,#7030A0,Resp.,physiology.respiration.per_subject_h,h,9.4
+shinobi,Videogames,Physiology,#7030A0,PPG,physiology.plethysmograph.per_subject_h,h,8.3
+shinobi,Videogames,Physiology,#7030A0,EDA,physiology.eda.per_subject_h,h,9.6
 shinobi,Videogames,Physiology,#7030A0,Eye,physiology.eye_tracking.per_subject_h,h,
 things,Taskscapes,Brain,#4472C4,fMRI,neuroimaging.fmri.per_subject_h,h,16.4
 things,Taskscapes,Task content,#538135,Images,tasks.images.per_subject_unique,#img,4320.0
