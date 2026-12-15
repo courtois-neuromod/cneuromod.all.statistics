@@ -2884,13 +2884,11 @@ shinobi	sub-01	ses-013	sub-01_ses-013_task-shinobi_run-04	0.17300555555555558	Tr
 shinobi	sub-01	ses-013	sub-01_ses-013_task-shinobi_run-05	0.19204444444444446	True	1.0	True	0.3636	False	1.0	True	1.0	True
 shinobi	sub-01	ses-013	sub-01_ses-013_task-shinobi_run-06	0.17176388888888888	True	1.0	True	0.7	False	1.0	True	1.0	True
 shinobi	sub-02	ses-002	sub-02_ses-002_task-shinobi_run-01	0.17010833333333333	True	0.8	False	0.3	False	1.0	True	0.9	True
-shinobi	sub-02	ses-002	sub-02_ses-002_task-shinobi_run-02	0.2086	True	0.8333	True	0.4167	False	1.0	True	0.9167	True
 shinobi	sub-02	ses-002	sub-02_ses-002_task-shinobi_run-03	0.19990833333333333	True	0.7273	False	0.3636	False	1.0	True	1.0	True
 shinobi	sub-02	ses-002	sub-02_ses-002_task-shinobi_run-04	0.1895611111111111	True	0.9091	True	0.4545	False	1.0	True	1.0	True
 shinobi	sub-02	ses-002	sub-02_ses-002_task-shinobi_run-05	0.18335277777777778	True	0.8182	True	0.4545	False	1.0	True	1.0	True
 shinobi	sub-02	ses-005	sub-02_ses-005_task-shinobi_run-01	0.19080277777777777	True	0.0	False	0.1818	False	1.0	True	0.9091	True
 shinobi	sub-02	ses-005	sub-02_ses-005_task-shinobi_run-02	0.16845277777777776	True	0.2	False	0.2	False	1.0	True	1.0	True
-shinobi	sub-02	ses-006	sub-02_ses-006_task-shinobi_run-01	0.20818611111111113	True	0.0	False	0.25	False	1.0	True	1.0	True
 shinobi	sub-02	ses-006	sub-02_ses-006_task-shinobi_run-02	0.20777222222222222	True	0.0833	False	0.5	False	1.0	True	1.0	True
 shinobi	sub-02	ses-006	sub-02_ses-006_task-shinobi_run-03	0.19411388888888886	True	0.0	False	0.8182	True	1.0	True	1.0	True
 shinobi	sub-02	ses-007	sub-02_ses-007_task-shinobi_run-01	0.18418055555555554	True	0.0	False	0.1818	False	0.9091	True	0.5455	False
@@ -2974,7 +2972,6 @@ shinobi	sub-04	ses-008	sub-04_ses-008_task-shinobi_run-03	0.18666388888888888	Tr
 shinobi	sub-04	ses-008	sub-04_ses-008_task-shinobi_run-04	0.19908055555555554	True	1.0	True	0.2727	False	1.0	True	1.0	True
 shinobi	sub-04	ses-008	sub-04_ses-008_task-shinobi_run-05	0.17673055555555556	True	1.0	True	0.4	False	1.0	True	1.0	True
 shinobi	sub-04	ses-009	sub-04_ses-009_task-shinobi_run-01	0.19245833333333334	True	1.0	True	1.0	True	1.0	True	0.8182	True
-shinobi	sub-04	ses-009	sub-04_ses-009_task-shinobi_run-02	0.1978388888888889	True	1.0	True	1.0	True	1.0	True	1.0	True
 shinobi	sub-04	ses-009	sub-04_ses-009_task-shinobi_run-03	0.19287222222222222	True	1.0	True	1.0	True	1.0	True	0.9091	True
 shinobi	sub-04	ses-009	sub-04_ses-009_task-shinobi_run-04	0.18335277777777778	True	1.0	True	1.0	True	1.0	True	1.0	True
 shinobi	sub-04	ses-009	sub-04_ses-009_task-shinobi_run-05	0.20197777777777778	True	1.0	True	1.0	True	1.0	True	1.0	True
@@ -3017,11 +3014,6 @@ shinobi	sub-06	ses-008	sub-06_ses-008_task-shinobi_run-02	0.19618333333333332	Tr
 shinobi	sub-06	ses-008	sub-06_ses-008_task-shinobi_run-03	0.20653055555555555	True	1.0	True	0.25	False	1.0	True	1.0	True
 shinobi	sub-06	ses-008	sub-06_ses-008_task-shinobi_run-04	0.21811944444444445	True	1.0	True	0.3077	False	1.0	True	1.0	True
 shinobi	sub-06	ses-008	sub-06_ses-008_task-shinobi_run-05	0.15065555555555557	True	1.0	True	0.0	False	1.0	True	1.0	True
-shinobi	sub-06	ses-009	sub-06_ses-009_task-shinobi_run-01	0.20363333333333333	True	1.0	True	0.0833	False	1.0	True	1.0	True
-shinobi	sub-06	ses-009	sub-06_ses-009_task-shinobi_run-02	0.20694444444444443	True	1.0	True	0.1667	False	1.0	True	1.0	True
-shinobi	sub-06	ses-009	sub-06_ses-009_task-shinobi_run-03	0.2152222222222222	True	1.0	True	0.1667	False	1.0	True	1.0	True
-shinobi	sub-06	ses-009	sub-06_ses-009_task-shinobi_run-04	0.17921388888888887	True	1.0	True	0.0	False	1.0	True	1.0	True
-shinobi	sub-06	ses-009	sub-06_ses-009_task-shinobi_run-05	0.18252500000000002	True	1.0	True	0.1	False	1.0	True	1.0	True
 shinobi	sub-06	ses-010	sub-06_ses-010_task-shinobi_run-01	0.19866666666666669	True	1.0	True	0.4545	False	1.0	True	1.0	True
 shinobi	sub-06	ses-010	sub-06_ses-010_task-shinobi_run-02	0.22101666666666667	True	1.0	True	0.4615	False	1.0	True	1.0	True
 shinobi	sub-06	ses-010	sub-06_ses-010_task-shinobi_run-03	0.17052222222222221	True	1.0	True	0.6	False	1.0	True	1.0	True

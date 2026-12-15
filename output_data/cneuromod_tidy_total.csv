@@ -379,24 +379,24 @@ retinotopy,Functional localizers,Physiology,#7030A0,Resp.,physiology.respiration
 retinotopy,Functional localizers,Physiology,#7030A0,PPG,physiology.plethysmograph.total_h,h,
 retinotopy,Functional localizers,Physiology,#7030A0,EDA,physiology.eda.total_h,h,
 retinotopy,Functional localizers,Physiology,#7030A0,Eye,physiology.eye_tracking.total_h,h,
-shinobi,Videogames,Brain recordings,#4472C4,fMRI,neuroimaging.fmri.total_h,h,39.9
+shinobi,Videogames,Brain recordings,#4472C4,fMRI,neuroimaging.fmri.total_h,h,41.5
 shinobi,Videogames,Brain recordings,#4472C4,EEG,neuroimaging.eeg.total_h,h,
 shinobi,Videogames,Brain recordings,#4472C4,MEG,neuroimaging.meg.total_h,h,
 shinobi,Videogames,Brain recordings,#4472C4,iEEG,neuroimaging.ieeg.total_h,h,
 shinobi,Videogames,Brain recordings,#4472C4,Ca²⁺,neuroimaging.calcium_imaging.total_h,h,
 shinobi,Videogames,Task content,#538135,Images,tasks.images.total_unique,#img,
-shinobi,Videogames,Task content,#538135,Video,tasks.video.total_unique,h,39.9
-shinobi,Videogames,Task content,#538135,Audio,tasks.audio.total_unique,h,39.9
+shinobi,Videogames,Task content,#538135,Video,tasks.video.total_unique,h,41.5
+shinobi,Videogames,Task content,#538135,Audio,tasks.audio.total_unique,h,41.5
 shinobi,Videogames,Task content,#538135,Speech,tasks.speech_listening.total_unique,h,
 shinobi,Videogames,Task content,#538135,Text,tasks.text_reading.total_unique,h,
 shinobi,Videogames,Task content,#538135,Rest,tasks.resting_state.total_h,h,
 shinobi,Videogames,Task content,#538135,Controlled,tasks.controlled.total_h,h,
-shinobi,Videogames,Task content,#538135,Games,tasks.game.total_h,h,39.9
+shinobi,Videogames,Task content,#538135,Games,tasks.game.total_h,h,41.5
 shinobi,Videogames,Task content,#538135,Contrasts,tasks.contrasts.total,#,
-shinobi,Videogames,Physiology,#7030A0,ECG,physiology.ecg.total_h,h,23.1
-shinobi,Videogames,Physiology,#7030A0,Resp.,physiology.respiration.total_h,h,37.5
-shinobi,Videogames,Physiology,#7030A0,PPG,physiology.plethysmograph.total_h,h,33.2
-shinobi,Videogames,Physiology,#7030A0,EDA,physiology.eda.total_h,h,38.5
+shinobi,Videogames,Physiology,#7030A0,ECG,physiology.ecg.total_h,h,23.5
+shinobi,Videogames,Physiology,#7030A0,Resp.,physiology.respiration.total_h,h,39.1
+shinobi,Videogames,Physiology,#7030A0,PPG,physiology.plethysmograph.total_h,h,34.5
+shinobi,Videogames,Physiology,#7030A0,EDA,physiology.eda.total_h,h,40.2
 shinobi,Videogames,Physiology,#7030A0,Eye,physiology.eye_tracking.total_h,h,
 things,Taskscapes,Brain recordings,#4472C4,fMRI,neuroimaging.fmri.total_h,h,65.6
 things,Taskscapes,Brain recordings,#4472C4,EEG,neuroimaging.eeg.total_h,h,

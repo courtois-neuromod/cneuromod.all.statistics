@@ -24,17 +24,17 @@
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "957195a074bb3d75f049f4fe595804851705a35e",
+        "commit": "09242021b6c9ab73ef0c4a438589009b36fefa11",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "67eb471b9dee33038d4b3c690910936d0a3df0a84deb60bfe15931bfcdd5a5b8"
+    "manifest_sha256": "a18acdbcfb35fd259b83af0250ba448440609e89f704a55f5da4e3e11a8fc8e6"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "24e89010633453ecd8e66f2d16fdb14b14985b6dc39985a46fb56cc7165499db",
+      "sha256": "21a9e38ff7722519d71c897328ca0238e94bd70a10ae10cc31dcbda4a8a8a888",
       "size_bytes": 12376
     },
     "cneuromod_maturity.csv": {
@@ -46,15 +46,15 @@
       "size_bytes": 4076
     },
     "cneuromod_summary.yaml": {
-      "sha256": "de61d0245af38c279bbe12990c5147409ab84859bb4fdd389a9e40fe7aa16641",
-      "size_bytes": 1282
+      "sha256": "952a988984ed4b7ef18b3b2f6f3ca061e7cc14514f7266ef2d909630f6579db3",
+      "size_bytes": 1296
     },
     "cneuromod_tidy_per_subject.csv": {
-      "sha256": "1237c74425dcbb9d66ce439463d262b89f0d49df1b40ba99f4eb6c32ae3d2382",
-      "size_bytes": 28841
+      "sha256": "2e78e5822b2022466c8f26f3e083447046b293fb59610339e3bd2c6524a0bdfe",
+      "size_bytes": 28842
     },
     "cneuromod_tidy_total.csv": {
-      "sha256": "e1ade7c20b3860996cbc0659ee224a09d1e6d125c70d0b6fec22b002ddf114b4",
+      "sha256": "8d8d711d27ac1299ada739b835d8f084d05bbdeb316cb306449c8d9ed96205b2",
       "size_bytes": 34588
     },
     "completeness_summary.tsv": {
@@ -62,84 +62,84 @@
       "size_bytes": 63642
     },
     "figure_cneuromod_comparison_per_subject.png": {
-      "sha256": "298cd50e4b94afef36f1eb40ea1bca2d360cb7ce0f75a0721c53ccdaba879be9",
-      "size_bytes": 463881
+      "sha256": "5bf976e51788015593ffed7b434735ecf39798217b5d44038df0824806e22fd8",
+      "size_bytes": 463479
     },
     "figure_cneuromod_comparison_total.png": {
-      "sha256": "57e7cbd2ea4e3c3cdafca9811ebc2908bbc38082dfd3f9fa1561f3d2ccb8eef3",
-      "size_bytes": 512674
+      "sha256": "df5d5ac654a293436912656ecb827c1782ead7e6d58d8c6204017956e8689a70",
+      "size_bytes": 512714
     },
     "figure_fmri_hours_min_avg_max.png": {
-      "sha256": "4cda0253c57b1b22aefad0c57abbaf799f0b63d59cf728dc03be345bd508f1a6",
-      "size_bytes": 91286
+      "sha256": "c10ce2eb2b0cf8c10559bb3bd17644cdb800f1baf6dddfb9ace94ec2ba8c377a",
+      "size_bytes": 91206
     },
     "figure_fmri_per_subject_avg_session_duration_h.png": {
-      "sha256": "ce01784587be6e1625a805121b7706284972e1f58e4cf33963b867ff4a71a14b",
-      "size_bytes": 259811
+      "sha256": "20468460bb383440abe7835470de6e286208e6f26a9642f293b0f21e5448fcdc",
+      "size_bytes": 259103
     },
     "figure_fmri_per_subject_avg_volumes_per_session.png": {
-      "sha256": "66956c5035df19d6b0d9998d8314c034884b08ad646f4daf5b06683dfd1e7a98",
-      "size_bytes": 299244
+      "sha256": "8383ee4cb05ddabc74cb8aeb168d4a8482d4f47c4bb8e86d180d7e252ee8e258",
+      "size_bytes": 298988
     },
     "figure_fmri_per_subject_total_duration_h.png": {
-      "sha256": "0ac00ab4a4c610c2c91a279e9e09fe49ce5a7a590d1b27a97a6dac1382f537b3",
-      "size_bytes": 229507
+      "sha256": "1f0b8fecdb52e9f91f12ae6a0006a4a7001e41efe6a271d3c93384192abe543d",
+      "size_bytes": 229455
     },
     "figure_fmri_per_subject_total_runs.png": {
-      "sha256": "cc85e3cb64c711cff6413997aca93bf05acaa6efe4f7409dee08daadc55a2181",
-      "size_bytes": 234723
+      "sha256": "2113eaeceb9081f699c6344ce92abd77fd884cad9a24ccdd8791fa32e70106c1",
+      "size_bytes": 234404
     },
     "figure_fmri_per_subject_total_volumes.png": {
-      "sha256": "846522d47782e2fd14d9e1f1d8d72f5d1f80cf3f8c8eccc0df9b2c36a45c89be",
-      "size_bytes": 303121
+      "sha256": "441f4531bfec65b10235576c1be52122f30ae350cd9111e159ea44dc3bce5350",
+      "size_bytes": 302144
     },
     "figure_fmri_stats.png": {
-      "sha256": "31b3aae9e446062b45c7258230c71a85f5fcc85fc31d5bb006235e52ace6b3bd",
-      "size_bytes": 206766
+      "sha256": "06e12c61aa150935305d0643ad5a43ab545b1bb7373b4995fc70670ad48dcea2",
+      "size_bytes": 202363
     },
     "figure_fmri_total_hours.png": {
-      "sha256": "d71fc8e8616247f3c0915162ca4c863eddd8f79406e57f207a37a7078ac24187",
-      "size_bytes": 78778
+      "sha256": "f06293398ebd420298b5241670959c1f43accff416af110857435dc0d403c5c4",
+      "size_bytes": 77557
     },
     "figure_fmri_total_volumes.png": {
-      "sha256": "75655d84c84eb6f51ec85b88a18f50118f134367455f200bc730491aa2c58dbf",
-      "size_bytes": 77011
+      "sha256": "86d9411c417704f2dae4567ac2b02a6d90c2f78db6c30670de562136a8163001",
+      "size_bytes": 77007
     },
     "figure_fmri_volumes_min_avg_max.png": {
-      "sha256": "2fa80ec2e070df5601c42a52cd578bfa40cc2a15f2b6baaf1805a80b2b7fcd57",
-      "size_bytes": 94861
+      "sha256": "7085dab2eb354422187fbbfafc0c597fbc708221559aa7581193cd8ca54a09cf",
+      "size_bytes": 94795
     },
     "figure_sessions.png": {
-      "sha256": "84d80ccfd9a05ad26be311014e19b7c65be2be9c0be8ea6ca6630e25973f067f",
-      "size_bytes": 260283
+      "sha256": "e6decf30ee80e0a766c3424fc9ab5f5e5f6271e427fa5959e832f801a907bc54",
+      "size_bytes": 260308
     },
     "fmri_stats.json": {
       "sha256": "3d17ffa628efdc20f05c246a301c8132a429a3496ceafbdbbe5a563897efee60",
       "size_bytes": 1729
     },
     "fmri_stats.tsv": {
-      "sha256": "96e468f4f718d37dcda56359b452cb7efb1812377ed3a146d5a5ad3c88b9f9a2",
-      "size_bytes": 1374
+      "sha256": "f698a9195fdc1000713a39cd5901f66e838999ab46da326db35ee19274b6b3c1",
+      "size_bytes": 1370
     },
     "fmri_stats_per_subject.tsv": {
-      "sha256": "a1dd00b625baf9d8cf9c88f60a48fd4d4799055e4fdec5b2f58db505eb6c6645",
-      "size_bytes": 5941
+      "sha256": "191cb22a31d1d0c897138a4d4af915027b15082be646e7402bc7b9539bf35eb1",
+      "size_bytes": 5942
     },
     "physio_crosscheck.tsv": {
-      "sha256": "4585778c2f5279134572d3739eeeeed23d0ee38f9ba4e4f3855e133d892f1447",
+      "sha256": "19a10918d6345d1e08f9d6dd8885cdfcbd3f71219a4b7df22b8dadde8708d110",
       "size_bytes": 513
     },
     "physio_runs.tsv": {
-      "sha256": "79a0c81f95356455924f3a8cc5c5e657dcc2f3a6ecee0d7d0a4ad961509dced9",
-      "size_bytes": 339176
+      "sha256": "993e1ee493ba1598f398b59a548b65e497f64eef43adf3aa7c15eaf61e2db481",
+      "size_bytes": 338212
     },
     "physio_stats.tsv": {
-      "sha256": "ac52608bae1b8ebdd026d52be7dc0411c7ce1e4dca5343f176446a8db42533ab",
+      "sha256": "f4d8c1a19eab735b85f5058210d713de92bd6bb12a79e80db1b21f581d4d2ba8",
       "size_bytes": 957
     },
     "physio_stats_per_subject.tsv": {
-      "sha256": "3c885be48887b993f049c0564d942630e2eb53e36b95ab67f26b05ca5049b493",
-      "size_bytes": 3648
+      "sha256": "1a6e0bc78381fe0440e974a069874b0d69d315735498b51f58060d5acd1ae8ab",
+      "size_bytes": 3641
     },
     "release_dashboard.html": {
       "sha256": "cdb91aff62f7d92b3a8589d415663d9567ef33202f80203fba814c0b187acacc",
@@ -606,22 +606,22 @@
       "size_bytes": 73148
     },
     "session_counts.tsv": {
-      "sha256": "ca217ec000bbe065b3a37688df9bf72a38683f0cb30b170550ac8f8750f3710e",
+      "sha256": "b7d82ab3dfc49ebcda155b11e650e7bcec546d3a984bc74189b9c8b3a7b47f65",
       "size_bytes": 2550
     },
     "total_acquisition_time_per_dataset_per_subject.png": {
-      "sha256": "465dc3f18eced72580def7fb8968df8514784920eb44b1b7a623fb461abb9da7",
-      "size_bytes": 177081
+      "sha256": "f659eaa228190fabab8ae4d98e0e74557a57148a9535443e40c81fe9e8897471",
+      "size_bytes": 177047
     },
     "total_volumes_per_dataset_per_subject.png": {
-      "sha256": "bc9b8839b794cf76dcda7d6e7e9c11fb5c8632bd7daa6ebfc001b85eb898d7d2",
-      "size_bytes": 176247
+      "sha256": "3c6a549c539eca17193f46c75b7a9bb19c2bf1e2e65a38221bc4dc1f03f84baa",
+      "size_bytes": 176258
     }
   },
-  "recorded_at": "2026-12-12T21:20:26+00:00",
+  "recorded_at": "2026-12-15T00:32:58+00:00",
   "repository": {
     "branch": "main",
-    "commit": "ad3600b5500f05acc6b155ee92770f24934b3623",
+    "commit": "facf43c04c5701a9a3a35c61db4dbf7754a3b96f",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"
