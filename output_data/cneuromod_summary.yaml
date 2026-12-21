@@ -1,38 +1,38 @@
 name: CNeuroMod
 neuroimaging:
   fmri:
-    per_subject_h: 158.9
-    total_h: 953.2
+    per_subject_h: 158.6
+    total_h: 951.6
 physiology:
   ecg:
-    per_subject_h: 78.3
-    total_h: 469.70000000000005
+    per_subject_h: 78.2
+    total_h: 469.3
   eda:
-    per_subject_h: 84.0
-    total_h: 503.70000000000005
+    per_subject_h: 83.7
+    total_h: 502.0
   eye_tracking:
     per_subject_h: 22.7
     total_h: 135.9
   plethysmograph:
-    per_subject_h: 81.7
-    total_h: 490.40000000000003
+    per_subject_h: 81.5
+    total_h: 489.1
   respiration:
-    per_subject_h: 89.1
-    total_h: 534.8
+    per_subject_h: 88.9
+    total_h: 533.1999999999999
 subjects_n: 6
 tasks:
   audio:
-    per_subject_unique: 124.3
-    per_subject_with_repetition: 136.0
-    total_unique: 305.5
-    total_with_repetition: 739.6
+    per_subject_unique: 123.89999999999999
+    per_subject_with_repetition: 135.6
+    total_unique: 303.9
+    total_with_repetition: 738.0
   contrasts: 62
   controlled:
     per_subject_h: 28.7
     total_h: 172.17
   game:
-    per_subject_h: 36.2
-    total_h: 217.2
+    per_subject_h: 35.9
+    total_h: 215.6
   images:
     per_subject_unique: 4320
     per_subject_with_repetition: 12960
@@ -52,7 +52,7 @@ tasks:
     total_unique: 4.0
     total_with_repetition: 38.2
   video:
-    per_subject_unique: 122.0
-    per_subject_with_repetition: 125.0
-    total_unique: 296.7
-    total_with_repetition: 684.4
+    per_subject_unique: 121.6
+    per_subject_with_repetition: 124.6
+    total_unique: 295.1
+    total_with_repetition: 682.8

@@ -272,7 +272,7 @@
       },
       "fmriprep": {
         "annex": "c62ac42e685efe2a7a8871494cb604d89951e5da",
-        "head": "1a133086c360efd44f1b918718efe83efd81068c"
+        "head": "2c41f75d577a6288ff84ec58a8f1ebb6cdc5ab4d"
       },
       "timeseries": {
         "annex": "197bca72dc8ff748e93612c9c9481b246869def5",
@@ -360,6 +360,6 @@
       }
     }
   },
-  "recorded_at": "2026-12-15T00:32:58+00:00",
+  "recorded_at": "2026-12-21T14:16:35+00:00",
   "schema": 1
 }

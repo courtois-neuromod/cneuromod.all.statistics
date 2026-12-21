@@ -18,23 +18,23 @@
       "requests": "2.33.1",
       "s3fs": "2026.9.0"
     },
-    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
     "python": "3.12.16"
   },
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "09242021b6c9ab73ef0c4a438589009b36fefa11",
+        "commit": "eb665a8ecdd2bfc44217e9b6791487a2350ff70b",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "a18acdbcfb35fd259b83af0250ba448440609e89f704a55f5da4e3e11a8fc8e6"
+    "manifest_sha256": "3e8c56ae5753033b096a89e55a2cfb1b05b9b0eff39e392ccb469417fc7fa0a1"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "21a9e38ff7722519d71c897328ca0238e94bd70a10ae10cc31dcbda4a8a8a888",
+      "sha256": "b8684270b3c98b2e972f2aa82630668757d1b145b7ca5b59d88eb49c5b97c199",
       "size_bytes": 12376
     },
     "cneuromod_maturity.csv": {
@@ -46,15 +46,15 @@
       "size_bytes": 4076
     },
     "cneuromod_summary.yaml": {
-      "sha256": "952a988984ed4b7ef18b3b2f6f3ca061e7cc14514f7266ef2d909630f6579db3",
-      "size_bytes": 1296
+      "sha256": "de61d0245af38c279bbe12990c5147409ab84859bb4fdd389a9e40fe7aa16641",
+      "size_bytes": 1282
     },
     "cneuromod_tidy_per_subject.csv": {
-      "sha256": "2e78e5822b2022466c8f26f3e083447046b293fb59610339e3bd2c6524a0bdfe",
-      "size_bytes": 28842
+      "sha256": "1237c74425dcbb9d66ce439463d262b89f0d49df1b40ba99f4eb6c32ae3d2382",
+      "size_bytes": 28841
     },
     "cneuromod_tidy_total.csv": {
-      "sha256": "8d8d711d27ac1299ada739b835d8f084d05bbdeb316cb306449c8d9ed96205b2",
+      "sha256": "e1ade7c20b3860996cbc0659ee224a09d1e6d125c70d0b6fec22b002ddf114b4",
       "size_bytes": 34588
     },
     "completeness_summary.tsv": {
@@ -62,12 +62,12 @@
       "size_bytes": 63642
     },
     "figure_cneuromod_comparison_per_subject.png": {
-      "sha256": "5bf976e51788015593ffed7b434735ecf39798217b5d44038df0824806e22fd8",
-      "size_bytes": 463479
+      "sha256": "298cd50e4b94afef36f1eb40ea1bca2d360cb7ce0f75a0721c53ccdaba879be9",
+      "size_bytes": 463881
     },
     "figure_cneuromod_comparison_total.png": {
-      "sha256": "df5d5ac654a293436912656ecb827c1782ead7e6d58d8c6204017956e8689a70",
-      "size_bytes": 512714
+      "sha256": "57e7cbd2ea4e3c3cdafca9811ebc2908bbc38082dfd3f9fa1561f3d2ccb8eef3",
+      "size_bytes": 512674
     },
     "figure_fmri_hours_min_avg_max.png": {
       "sha256": "c10ce2eb2b0cf8c10559bb3bd17644cdb800f1baf6dddfb9ace94ec2ba8c377a",
@@ -126,7 +126,7 @@
       "size_bytes": 5942
     },
     "physio_crosscheck.tsv": {
-      "sha256": "19a10918d6345d1e08f9d6dd8885cdfcbd3f71219a4b7df22b8dadde8708d110",
+      "sha256": "bd6d457a8b6f379a42b9460fa4a80fc291f487435da930e786f175d6978428f1",
       "size_bytes": 513
     },
     "physio_runs.tsv": {
@@ -618,10 +618,10 @@
       "size_bytes": 176258
     }
   },
-  "recorded_at": "2026-12-15T00:32:58+00:00",
+  "recorded_at": "2026-12-21T14:16:35+00:00",
   "repository": {
     "branch": "main",
-    "commit": "facf43c04c5701a9a3a35c61db4dbf7754a3b96f",
+    "commit": "e7d99ad0b261953a7ec9ee8aeb11c8f659e2fcfd",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"
