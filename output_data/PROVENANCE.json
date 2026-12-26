@@ -18,23 +18,23 @@
       "requests": "2.33.1",
       "s3fs": "2026.9.0"
     },
-    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
     "python": "3.12.16"
   },
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "eb665a8ecdd2bfc44217e9b6791487a2350ff70b",
+        "commit": "62ac39db202ffc29a9cae9f9e946b6b89bbc3435",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "3e8c56ae5753033b096a89e55a2cfb1b05b9b0eff39e392ccb469417fc7fa0a1"
+    "manifest_sha256": "f5c3da03f8a62a68d6d5d668d4dfee74878be234772e28039478c8104f445b89"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "b8684270b3c98b2e972f2aa82630668757d1b145b7ca5b59d88eb49c5b97c199",
+      "sha256": "9de5e3b79901c7d73d5513730f4c99c01c20a8e219a8d3af1335f3820a9f3c60",
       "size_bytes": 12376
     },
     "cneuromod_maturity.csv": {
@@ -58,8 +58,8 @@
       "size_bytes": 34588
     },
     "completeness_summary.tsv": {
-      "sha256": "3a8100cbfcc719fb85f93398c047010cbda5dab1ff5e1be7776d2b2b75dca2f2",
-      "size_bytes": 63642
+      "sha256": "cf106bb0d380aed11e07e0acae45853adb3fb80dfc44231c3824901f85c4a589",
+      "size_bytes": 63719
     },
     "figure_cneuromod_comparison_per_subject.png": {
       "sha256": "298cd50e4b94afef36f1eb40ea1bca2d360cb7ce0f75a0721c53ccdaba879be9",
@@ -142,12 +142,12 @@
       "size_bytes": 3641
     },
     "release_dashboard.html": {
-      "sha256": "cdb91aff62f7d92b3a8589d415663d9567ef33202f80203fba814c0b187acacc",
-      "size_bytes": 232381
+      "sha256": "15984f6bd942dbd62d60ee09ceeff5e08fd846e0d369db848d412d017178ee68",
+      "size_bytes": 232378
     },
     "release_dashboard_data/emotion-videos.json": {
-      "sha256": "9790915dc4bbc37a2ff91274d66adb4dd50f98c914d723ee5b0c69daad6be6a5",
-      "size_bytes": 16944
+      "sha256": "21527ee095e016e89ace3eab3f17dc65463cdf8cacf9de6f79ee8554a0292ec5",
+      "size_bytes": 34149
     },
     "release_dashboard_data/floc.json": {
       "sha256": "7589b0fa240c0bca47bb49ac11f4842b05d77abd04c1f8286ea0170a1547044d",
@@ -226,24 +226,24 @@
       "size_bytes": 4758
     },
     "run_tables/emotion-videos/emotion-videos_sub-01_runs.tsv": {
-      "sha256": "56aebf35538c7e4225208b936b1a2f4f8a91fafd9b01419e7ef94595fae0094a",
-      "size_bytes": 27496
+      "sha256": "d4e8efa0882f55b568bc66e17f4838a3351488e1de93b06d23732a80e62bb0c0",
+      "size_bytes": 27820
     },
     "run_tables/emotion-videos/emotion-videos_sub-02_runs.tsv": {
-      "sha256": "01166b06c7686e58a2c059273bce2843da390f32c18789a95f240f66118631cf",
-      "size_bytes": 27496
+      "sha256": "f23e3a79c28e220110e42321ade2e1365b5e55810c566002c65530d4b9de8f30",
+      "size_bytes": 27820
     },
     "run_tables/emotion-videos/emotion-videos_sub-03_runs.tsv": {
-      "sha256": "fc7ecad49955ed34ed732dae1456c9341e1bb0cbd82ecb8b944633db7eca7809",
-      "size_bytes": 29782
+      "sha256": "c49860bc045f413e2a1718b2bfc1183dfc4ec6b19f2778045a7c2543c68462ab",
+      "size_bytes": 30133
     },
     "run_tables/emotion-videos/emotion-videos_sub-05_runs.tsv": {
-      "sha256": "9b6bde301fd2390c8e575842ea5f27d021ce834923b665cd12c6e74754abd16d",
-      "size_bytes": 29020
+      "sha256": "f0c2fed8b1d9e7a5cfc9b0949bc0925e13a6fbb8f9ef62b8e69e9905b7b10168",
+      "size_bytes": 29362
     },
     "run_tables/emotion-videos/emotion-videos_sub-06_runs.tsv": {
-      "sha256": "d92dd5a05458ee3e67f495d01da3b3a4ef2aa4fde9f62871736ccb988357ad63",
-      "size_bytes": 27496
+      "sha256": "509fd891442a17b74ffbb13800022d88757890922ca5bbaaa65f72d4e7f9e34a",
+      "size_bytes": 27820
     },
     "run_tables/floc/floc_sub-01_runs.tsv": {
       "sha256": "c9109deed266bc4e2dcb99f01a5728fdcf4dd54a4cb718d9f5a20a3c4942cd00",
@@ -618,10 +618,10 @@
       "size_bytes": 176258
     }
   },
-  "recorded_at": "2026-12-21T14:16:35+00:00",
+  "recorded_at": "2026-12-26T21:50:38+00:00",
   "repository": {
     "branch": "main",
-    "commit": "e7d99ad0b261953a7ec9ee8aeb11c8f659e2fcfd",
+    "commit": "32f315f6c089b6c37c5fe30a57d1db772e65adab",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"

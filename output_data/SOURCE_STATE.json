@@ -9,7 +9,7 @@
     },
     "emotion-videos": {
       "bids": {
-        "annex": "653c3e738614b3dd48119bb7a0f4cd12e21dbfbe",
+        "annex": "62754d6cb6f5f8ae73f842cdf236487044a045d0",
         "head": "c0a637b7595035f2ca72dd7c18475612bd057d21"
       },
       "fmriprep": {
@@ -360,6 +360,6 @@
       }
     }
   },
-  "recorded_at": "2026-12-21T14:16:35+00:00",
+  "recorded_at": "2026-12-26T21:50:38+00:00",
   "schema": 1
 }
