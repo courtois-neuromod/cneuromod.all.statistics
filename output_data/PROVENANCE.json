@@ -24,22 +24,22 @@
   "inputs": {
     "assets": {
       "cneuromod_all": {
-        "commit": "3ffa06c932d52693bb3eeedf7696eb80f2b214bb",
+        "commit": "54dd68d88cd65510231e3f87232c3f8ef75de85f",
         "resolved_path": "/home/runner/work/cneuromod.all/cneuromod.all",
         "sha256": null
       }
     },
     "manifest_file": "source_data/MANIFEST.json",
-    "manifest_sha256": "b8f112569b3fa01710954445f10a93fb100555710699ad49d3acbb2005068cac"
+    "manifest_sha256": "95d9d2d70db156af6779c3173416174bb1b366c3d0260c195f7ec1b6299760ef"
   },
   "outputs": {
     "SOURCE_STATE.json": {
-      "sha256": "abdc2aaae009dd9847ca648c6adeab8fc0ccfded44b72923be52dd6f08a7f5bd",
+      "sha256": "dcab5ffaa7b66eee77b9d14be2c8aabfc5101864bebb4782f7a014aa65cdbf60",
       "size_bytes": 12376
     },
     "cneuromod_maturity.csv": {
-      "sha256": "8f3ab16f3c08be7be1a6a5d355a8b51c5b11172dd59d1c9b382455dd0effe8dc",
-      "size_bytes": 1465
+      "sha256": "7d35824a5f08c7311f73bae2497c09d02d34bc613ef5d0609df5aabe8cefe20f",
+      "size_bytes": 1724
     },
     "cneuromod_subjects.csv": {
       "sha256": "1754a842f04ee1ddee987c52e8563ceb11b6844696e140f3a01cdcf0cfb2d2b1",
@@ -618,10 +618,10 @@
       "size_bytes": 176258
     }
   },
-  "recorded_at": "2026-12-28T15:41:03+00:00",
+  "recorded_at": "2026-12-29T15:38:58+00:00",
   "repository": {
     "branch": "main",
-    "commit": "b34fc3bd82b3b9008daade5efd9f170cfa264cce",
+    "commit": "be9584aeff24e4b1e8910c5fc188f7e5f9a9bfaa",
     "dirty": true,
     "remote": "https://github.com/courtois-neuromod/cneuromod.all.statistics.git",
     "toplevel": "/home/runner/work/cneuromod.all/cneuromod.all/analysis/cneuromod.all.statistics"
